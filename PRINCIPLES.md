@@ -1,0 +1,43 @@
+# The Ten Inviolable Rules
+
+These are the rules that the cosmology must obey. They are non-negotiable. A setting can have wonderful names and enormous structures, but without rules it becomes a collection of excuses for whatever the plot requires.
+
+## 1. Nothing is outside the Whole
+
+Not even the creator, should one exist. The Whole is the totality of existence. There is no exterior, no beyond, no place that is not part of it.
+
+## 2. Existence does not imply connectivity
+
+Two things can exist without a route between them. Something can be part of the Whole without being spatially connected to anything else inside it.
+
+## 3. Dimensions are not automatically universes
+
+They have their own classifications and relationships. An Attached Domain is not a Worldfold. A Shared Domain is not a Cluster.
+
+## 4. Access is not ownership
+
+Being able to enter a domain does not grant control over it. Passage and authority are separate things.
+
+## 5. Power is not omnipotence
+
+Every powerful entity has limitations, even if those limitations are poorly understood. A god of storms might have little authority over the oceans. A guardian of one Worldfold might be unable to enter another.
+
+## 6. Destruction has a defined scope
+
+Destroying a Worldfold does not automatically erase every connected domain, Haven, or detached structure. A dimension's relationship with a universe determines what happens to it when that universe is destroyed.
+
+## 7. Travel requires a mechanism
+
+Every crossing has an address, a method, and usually a cost. Being powerful does not mean being able to travel everywhere.
+
+## 8. The past is not automatically editable
+
+Time travel may create consequences rather than simply overwrite history. Changing an event does not necessarily rewrite the Course you came from — it may create or enter another Course, leaving the original history intact.
+
+## 9. Knowledge is incomplete
+
+No entity, civilisation, or institution has a perfect map of the Whole. There can always be another Worldfold, another domain, another kind of life, another relationship between things that nobody has discovered.
+
+## 10. The system is older than its inhabitants
+
+Gods can be born, civilisations can rise, and entire Worldfolds can disappear without the underlying conditions of existence necessarily changing. The foundations — Presence, Difference, and Continuance — precede everything built upon them.

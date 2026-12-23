@@ -1,0 +1,49 @@
+name: Render Mermaid Diagrams
+
+on:
+  push:
+    paths:
+      - 'diagrams/**/*.mmd'
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Render .mmd to SVG
+        run: |
+          find diagrams -name '*.mmd' | while IFS= read -r src; do
+            rel="${src#diagrams/}"
+            name="${rel%.mmd}"
+            out="diagrams/rendered/${name}.svg"
+            mkdir -p "$(dirname "$out")"
+            echo "rendering $name …"
+            npx -y @mermaid-js/mermaid-cli \
+              -i "$src" \
+              -o "$out" \
+              -t dark \
+              -b transparent \
+              --quiet
+          done
+
+      - name: Commit rendered SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add diagrams/rendered/**/*.svg diagrams/rendered/*.svg
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "chore: re-render diagrams from .mmd sources"
+            git push
+          fi

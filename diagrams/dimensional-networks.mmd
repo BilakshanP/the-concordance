@@ -1,0 +1,56 @@
+flowchart TB
+    BTW["The Between"]
+
+    BTW --> ROOT["Rootways"]
+    BTW --> STAR["Starways"]
+    BTW --> DREAM["Dreamways"]
+    BTW --> ARCH["Arches"]
+    BTW --> DEEP["Deepways"]
+
+    ROOT --> WROOT["The Worldroot"]
+
+    WF1["Worldfold A"]
+    WF2["Worldfold B"]
+    WF3["Worldfold C"]
+    WF4["Worldfold D"]
+
+    ATT["Attached Domain"]
+    SHR["Shared Domain"]
+    DET["Detached Domain"]
+
+    ARCHIVE["Archive of Echoes"]
+    QSEA["The Quiet Sea"]
+    HINGE["The Hinge"]
+
+    ROOT -. "connects" .-> WF1
+    ROOT -. "connects" .-> WF2
+    ROOT -. "connects" .-> WF3
+
+    STAR -. "cosmic alignment" .-> WF1
+    STAR -. "cosmic alignment" .-> WF3
+
+    DREAM -. "consciousness" .-> WF2
+    DREAM -. "consciousness" .-> WF4
+
+    ARCH -. "constructed" .-> WF1
+    ARCH -. "constructed" .-> WF4
+
+    DEEP -. "rare passage" .-> DET
+
+    WF1 --- ATT
+    WF1 -.- SHR
+    WF2 -.- SHR
+
+    BTW -.- ARCHIVE
+    BTW -.- QSEA
+    BTW -.- HINGE
+
+    classDef whole fill:#25354d,color:#fff,stroke:#91a9c9
+    classDef structure fill:#244b4b,color:#fff,stroke:#82c6bb
+    classDef domain fill:#59452c,color:#fff,stroke:#d9b47d
+    classDef landmark fill:#493c61,color:#fff,stroke:#bca1df
+
+    class WF1,WF2,WF3,WF4 whole
+    class BTW,ROOT,STAR,DREAM,ARCH,DEEP structure
+    class ATT,SHR,DET domain
+    class WROOT,ARCHIVE,QSEA,HINGE landmark

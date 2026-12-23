@@ -1,0 +1,15 @@
+# Allowed non-ASCII Unicode characters.
+# One codepoint per line: U+XXXX followed by an optional comment.
+# The check-unicode recipe flags any non-ASCII character not listed here.
+
+U+00B7  # · middle dot (used in "see also" separators)
+U+03B1  # α alpha (Course names)
+U+03B2  # β beta
+U+03B3  # γ gamma
+U+2014  # — em dash (prose punctuation)
+U+2026  # … ellipsis (justfile/CI output)
+U+2190  # ← left arrow (CONTRIBUTING directory tree)
+U+2500  # ─ box drawing horizontal (justfile section banners)
+U+2502  # │ box drawing vertical (directory trees)
+U+2514  # └ box drawing up and right
+U+251C  # ├ box drawing vertical and right

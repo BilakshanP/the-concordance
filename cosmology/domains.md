@@ -1,0 +1,56 @@
+# Domains
+
+*Dimensions that are not universes.*
+
+A dimension is not necessarily a universe. Domains are places beyond ordinary spacetime, classified by their relationship to Worldfolds.
+
+## Types of Domains
+
+### Attached Domains
+
+Dimensions associated with one particular Worldfold. They share some relationship with its existence but do not necessarily occupy ordinary spacetime.
+
+Examples:
+- A Mirror Domain that reflects and distorts the physical world.
+- An Astral Domain where consciousness can travel independently of the body.
+- A Shadow Domain where physical laws behave differently.
+- A pocket realm created and maintained by a sufficiently powerful entity.
+
+### Shared Domains
+
+Dimensions connected to multiple Worldfolds. They may have their own native inhabitants, geography, and rules.
+
+A vast domain might be reachable from a thousand different universes. Its inhabitants might not even know that those universes exist.
+
+### Detached Domains
+
+Dimensions with no natural connection to a particular Worldfold. Almost like islands suspended in the deeper structure of existence.
+
+Accessing one might require a specific artefact, a ritual, an unusual astronomical event, or assistance from a being native to it.
+
+## Destruction and Survival
+
+A dimension's relationship with a universe determines what happens to it when that universe is destroyed.
+
+- An Attached Domain that relies entirely on its Worldfold may collapse with it.
+- A Shared Domain might survive, since it is anchored to multiple realities.
+- A Detached Domain has no such dependency and may persist indefinitely.
+
+There is no automatic rule that destroying a universe destroys every dimension associated with it.
+
+## Established Principles
+
+- Dimensions are not automatically universes. *(Rule 3)*
+- Access is not ownership. *(Rule 4)*
+- Destruction has a defined scope. *(Rule 6)*
+
+## Open Questions
+
+- Can an Attached Domain survive the destruction of its Worldfold if it has grown sufficiently independent?
+- Can a Detached Domain become Attached, or vice versa?
+- Are there domains that exist at the boundary between categories?
+- What determines whether a pocket realm is an Attached Domain or something lesser?
+
+---
+
+*See also: [Worldfolds](worldfolds.md) · [The Between](the-between.md) · [Glossary](../GLOSSARY.md)*

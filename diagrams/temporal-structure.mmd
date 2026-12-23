@@ -1,0 +1,35 @@
+flowchart TB
+    WF["A Worldfold"]
+
+    WF --> ORIGIN["Origin Event"]
+    ORIGIN --> CA["Course α"]
+    ORIGIN --> CB["Course β"]
+    CA --> CC["Course γ"]
+
+    HINGE["The Hinge"]
+    LHINGE["Local Hinge"]
+
+    CA -. "observable from" .-> HINGE
+    CB -. "observable from" .-> HINGE
+    CC -. "observable from" .-> HINGE
+    HINGE -. "can enter" .-> CA
+
+    LHINGE -. "thin boundary" .-> CB
+
+    TRAVEL["Time Travel"]
+    FORK["Does not rewrite the original Course"]
+    NEWC["Creates or enters another Course"]
+
+    TRAVEL --> FORK
+    FORK --> NEWC
+    TRAVEL -. "genuine stakes" .-> CA
+
+    classDef whole fill:#25354d,color:#fff,stroke:#91a9c9
+    classDef structure fill:#244b4b,color:#fff,stroke:#82c6bb
+    classDef temporal fill:#493c61,color:#fff,stroke:#bca1df
+    classDef consequence fill:#59452c,color:#fff,stroke:#d9b47d
+
+    class WF whole
+    class ORIGIN,CA,CB,CC structure
+    class HINGE,LHINGE temporal
+    class TRAVEL,FORK,NEWC consequence

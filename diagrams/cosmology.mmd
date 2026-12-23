@@ -1,0 +1,59 @@
+flowchart TB
+    W["THE WHOLE"]
+
+    W --> A["The Accord"]
+    W --> C["Clusters"]
+    W --> B["The Between"]
+    W --> D["Domains"]
+    W --> T["Temporal Structures"]
+    W --> Q["Death and Beyond"]
+    W --> E["Entities"]
+
+    A --> A1["Presence"]
+    A --> A2["Difference"]
+    A --> A3["Continuance"]
+
+    C --> F["Worldfolds"]
+    F --> H["Courses"]
+    F --> AD["Attached Domains"]
+
+    D --> D1["Attached"]
+    D --> D2["Shared"]
+    D --> D3["Detached"]
+
+    B --> R["Worldroot"]
+    B --> S["Starways"]
+    B --> DW["Dreamways"]
+    B --> AR["Arches"]
+    B --> DP["Deepways"]
+
+    T --> HI["The Hinge"]
+    T --> TA["Temporal Anomalies"]
+
+    Q --> QS["The Quiet"]
+    Q --> HV["Havens"]
+    Q --> DI["Dissolution"]
+
+    E --> M["Mortals"]
+    E --> AS["Ascendants"]
+    E --> SO["Sovereigns"]
+    E --> P["Principals"]
+
+    R -. "connects" .-> F
+    S -. "connects" .-> F
+    DW -. "accesses" .-> D
+    AR -. "opens passage to" .-> D
+    HI -. "accesses" .-> H
+    HV -. "receives" .-> F
+
+    classDef whole fill:#25354d,color:#fff,stroke:#91a9c9
+    classDef foundation fill:#493c61,color:#fff,stroke:#bca1df
+    classDef structure fill:#244b4b,color:#fff,stroke:#82c6bb
+    classDef domain fill:#59452c,color:#fff,stroke:#d9b47d
+    classDef entity fill:#49334b,color:#fff,stroke:#c49bc9
+
+    class W whole
+    class A,A1,A2,A3 foundation
+    class C,F,H,B,R,S,DW,AR,DP,T,HI,TA structure
+    class D,D1,D2,D3,AD,Q,QS,HV,DI domain
+    class E,M,AS,SO,P entity
