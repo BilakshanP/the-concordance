@@ -8,7 +8,7 @@ These questions preserve room for discovery. They are not gaps or errors — the
 
 - Did the First Witness initiate the first distinction, or did existence self-arise?
 - If the First Witness exists, is it still present? Is it aware? Does it act?
-- Can the foundations — Presence, Difference, and Continuance — themselves change?
+- Can the axioms — Presence, Difference, and Continuance — themselves change?
 - Is the Whole finite, infinite, or is the question itself a category error?
 
 ## The Accord
@@ -48,7 +48,7 @@ These questions preserve room for discovery. They are not gaps or errors — the
 
 ## Identity and Continuance
 
-- Is the Thread a consequence of the three foundations, or something independent?
+- Is the Thread a consequence of the three axioms, or something independent?
 - Can the Thread be observed, measured, or detected?
 - Can a being exist without a Thread — as pure pattern with no irreducible identity?
 - What happens to the Thread of a being that enters Dissolution? Does it dissipate, or does it return to something deeper?

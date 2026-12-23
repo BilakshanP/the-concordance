@@ -7,7 +7,7 @@ A reference of all terms used in The Concordance.
 | Term | Definition |
 |------|------------|
 | **The Whole** | The totality of existence. Every universe, domain, afterlife, timeline, law of nature, and thing that could meaningfully be said to exist. It has no exterior. |
-| **The Accord** | The coherence that emerges from the interaction of the three foundations. Not one universal physics textbook — different realities can have different laws, but they must be internally consistent. The Accord is not a governing body. It is a condition. |
+| **The Accord** | The coherence that emerges from the interaction of the three axioms. Not one universal physics textbook — different realities can have different laws, but they must be internally consistent. The Accord is not a governing body. It is a condition. |
 | **Presence** | The first axiom of existence. Something must exist to be distinguished. Logically prior to the Accord. |
 | **Difference** | The second axiom of existence. Things must be capable of being distinct from one another. Logically prior to the Accord. |
 | **Continuance** | The third axiom of existence. Things must have some form of persistence or relationship across change. Logically prior to the Accord. |

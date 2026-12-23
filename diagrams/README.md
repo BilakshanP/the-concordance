@@ -8,7 +8,7 @@ Mermaid source files for The Concordance. Rendered SVGs are in `rendered/`.
 
 The master structural diagram. Shows all first-level categories branching from THE WHOLE, with cross-links showing relationships between them.
 
-The foundations (Presence, Difference, Continuance) are logically prior to the Accord — they give rise to it, not the other way around. They are shown as children of the Accord for visual clarity. See `cosmology/the-whole.md` and `cosmology/the-accord.md`.
+The axioms (Presence, Difference, Continuance) are logically prior to the Accord — they give rise to it, not the other way around. They are shown as children of the Accord for visual clarity. See `cosmology/the-whole.md` and `cosmology/the-accord.md`.
 
 Entity classifications (Mortal, Ascendant, Sovereign, Principal) are orthogonal axes, not a hierarchy. A being can hold more than one.
 
@@ -18,9 +18,9 @@ Entity classifications (Mortal, Ascendant, Sovereign, Principal) are orthogonal 
 
 The three axioms (Presence, Difference, Continuance) and their pairwise interactions. Shows what each pair produces without the third, and how all three together give rise to the Accord.
 
-## accord-and-foundations.mmd
+## accord-and-axioms.mmd
 
-Shows the correct metaphysical relationship: foundations -> Accord -> coherence. Includes the distinction between apparent violations (unfamiliar physics) and actual violations (true contradictions).
+Shows the correct metaphysical relationship: axioms -> Accord -> coherence. Includes the distinction between apparent violations (unfamiliar physics) and actual violations (true contradictions).
 
 ## temporal-structure.mmd
 

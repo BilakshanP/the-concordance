@@ -40,4 +40,4 @@ No entity, civilisation, or institution has a perfect map of the Whole. There ca
 
 ## 10. The system is older than its inhabitants
 
-Gods can be born, civilisations can rise, and entire Worldfolds can disappear without the underlying conditions of existence necessarily changing. The foundations — Presence, Difference, and Continuance — precede everything built upon them.
+Gods can be born, civilisations can rise, and entire Worldfolds can disappear without the underlying conditions of existence necessarily changing. The axioms — Presence, Difference, and Continuance — precede everything built upon them.

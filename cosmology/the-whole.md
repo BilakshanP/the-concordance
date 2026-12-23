@@ -8,21 +8,21 @@ It is not a place. It has no coordinates, no physical boundary, and no exterior.
 
 Something can be part of the Whole without being spatially connected to anything else inside it. Two realities might both exist, yet have no possible route between them.
 
-## The Three Foundations
+## The Three Axioms
 
 Three fundamental conditions make existence possible:
 
-| Foundation | Meaning |
+| Axiom | Meaning |
 |------------|---------|
 | **Presence** | Something must exist to be distinguished. |
 | **Difference** | Things must be capable of being distinct from one another. |
 | **Continuance** | Things must have some form of persistence or relationship across change. |
 
-These are not gods, physical forces, or conscious beings. They are the foundations of coherence. Even a universe with completely unfamiliar physics must obey some equivalent of them.
+These are not gods, physical forces, or conscious beings. They are the axioms of coherence. Even a universe with completely unfamiliar physics must obey some equivalent of them.
 
-The three foundations are logically prior to the Accord. They are not governed by it — they are what gives rise to it. The Accord is the coherence that emerges from their interaction.
+The three axioms are logically prior to the Accord. They are not governed by it — they are what gives rise to it. The Accord is the coherence that emerges from their interaction.
 
-See [The Three Axioms](axioms.md) for the full treatment of each foundation.
+See [The Three Axioms](axioms.md) for the full treatment of each axiom.
 
 ## The Question of a Creator
 
@@ -44,7 +44,7 @@ This question is deliberately unanswered. Some civilisations worship the First W
 
 - Did the First Witness initiate the first distinction, or did existence self-arise?
 - If the First Witness exists, is it still present? Is it aware? Does it act?
-- Can the foundations themselves change, or are they truly immutable?
+- Can the axioms themselves change, or are they truly immutable?
 - Is the Whole finite, infinite, or is the question itself a category error?
 
 ---

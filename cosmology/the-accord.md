@@ -1,6 +1,6 @@
 # The Accord
 
-*The coherence that emerges from the foundations.*
+*The coherence that emerges from the axioms.*
 
 The [The Three Axioms](axioms.md) — Presence, Difference, and Continuance — give rise to the Accord.
 
@@ -8,13 +8,13 @@ The Accord is the coherence that emerges from their interaction. It is not one u
 
 ## Diagram
 
-![The Accord and its Foundations](../diagrams/rendered/accord-and-foundations.svg)
+![The Accord and its Axioms](../diagrams/rendered/accord-and-axioms.svg)
 
-## Relationship to the Foundations
+## Relationship to the Axioms
 
-The foundations are logically prior to the Accord. They are not governed by it — they are what makes it possible.
+The axioms are logically prior to the Accord. They are not governed by it — they are what makes it possible.
 
-- The foundations define the conditions under which anything can exist.
+- The axioms define the conditions under which anything can exist.
 - The Accord is the consequence: the requirement that those conditions produce coherent realities rather than contradictions.
 
 This means local realities can experience apparent violations, instability, or incompatible rules — without the Accord itself being broken. Something that looks contradictory to an observer may simply be a consequence of unfamiliar physics, not a violation of coherence.
@@ -40,8 +40,8 @@ The Accord is not a police force. It is not an institution, a court, or a counci
 
 ## Established Principles
 
-- The three foundations are logically prior to the Accord.
-- The Accord emerges from the foundations; it does not govern them.
+- The three axioms are logically prior to the Accord.
+- The Accord emerges from the axioms; it does not govern them.
 - Different realities may have entirely different physics, but each must be internally consistent.
 - The Accord is a condition of coherence, not a governing body.
 - Apparent violations are not actual violations.

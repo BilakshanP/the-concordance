@@ -13,9 +13,9 @@ Principals are not simply very powerful beings. Their nature is different from S
 
 A Principal of Time might be able to manipulate temporal relationships across multiple Worldfolds, but that does not automatically make it capable of creating life. A Principal of Memory might be able to access the Archive of Echoes in ways no other being can, but might have no authority over death.
 
-## Relationship to the Foundations
+## Relationship to the Axioms
 
-Principals may be related to the three foundations — Presence, Difference, and Continuance — but this is not established. It is possible that:
+Principals may be related to the three axioms — Presence, Difference, and Continuance — but this is not established. It is possible that:
 
 - Principals arise naturally when a principle becomes sufficiently concentrated or expressed.
 - Principals are created by the conditions of the Whole itself.

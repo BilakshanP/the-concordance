@@ -61,7 +61,7 @@ This is deliberately unanswered.
 
 ## Open Questions
 
-- Is the Thread a consequence of the three foundations, or something independent?
+- Is the Thread a consequence of the three axioms, or something independent?
 - Can the Thread be observed, measured, or detected?
 - Can a being exist without a Thread — as pure pattern with no irreducible identity?
 - What happens to the Thread of a being that enters Dissolution? Does it dissipate, or does it return to something deeper?
