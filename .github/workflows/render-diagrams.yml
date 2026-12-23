@@ -17,17 +17,32 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
 
+      - name: Check if SVGs already updated in this push
+        id: check
+        run: |
+          # If the triggering commit already includes rendered SVG changes,
+          # skip re-rendering to avoid redundant bot commits.
+          if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q '^diagrams/rendered/'; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "SVGs already updated in this commit, skipping render"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Setup Node.js
+        if: steps.check.outputs.skip != 'true'
         uses: actions/setup-node@v4
         with:
           node-version: '22'
 
       - name: Install Chromium dependencies
+        if: steps.check.outputs.skip != 'true'
         run: |
           sudo apt-get update
           sudo apt-get install -y chromium-browser
 
       - name: Render .mmd to SVG
+        if: steps.check.outputs.skip != 'true'
         run: |
           echo '{"args":["--no-sandbox","--disable-setuid-sandbox"]}' > /tmp/puppeteer-config.json
           find diagrams -name '*.mmd' | while IFS= read -r src; do
@@ -46,6 +61,7 @@ jobs:
           done
 
       - name: Commit rendered SVGs
+        if: steps.check.outputs.skip != 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
