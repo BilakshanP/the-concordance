@@ -48,12 +48,13 @@ These questions preserve room for discovery. They are not gaps or errors — the
 
 ## Identity and Continuance
 
-- Is the Thread a consequence of the three axioms, or something independent?
+- Does the Thread have properties that cannot be derived from the Continuance axiom alone?
 - Can the Thread be observed, measured, or detected?
 - Can a being exist without a Thread — as pure pattern with no irreducible identity?
 - What happens to the Thread of a being that enters Dissolution? Does it dissipate, or does it return to something deeper?
 - Can two Threads merge, or only branch?
 - Does the First Witness have a Thread?
+- When a Course diverges, does the divergence create two Threads from one prior Thread, or does the alternate individual already have an independent Thread that shares the same history? This distinction matters for resurrection and time travel.
 
 ## Death and Beyond
 
@@ -77,6 +78,7 @@ These questions preserve room for discovery. They are not gaps or errors — the
 - Was the Worldroot constructed, or did it form naturally?
 - Who or what maintains the Archive of Echoes?
 - Does the Quiet Sea have a boundary?
+- What is the Quiet Sea's classification — a region of the Between, a Domain, or something else entirely?
 - Can the Hinge be destroyed?
 
 ## The Unmoored
