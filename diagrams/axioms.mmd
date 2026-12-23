@@ -1,0 +1,36 @@
+%% The Concordance: The Three Axioms and their interactions
+
+flowchart TB
+
+    P["Presence\n(something must exist)"]
+    D["Difference\n(things must be distinct)"]
+    C["Continuance\n(things must persist)"]
+
+    PD["Presence + Difference\n\nThings exist and are distinct\nbut nothing persists.\nFrozen, disconnected instants."]
+    PC["Presence + Continuance\n\nSomething exists and persists\nbut nothing is distinguishable.\nUndifferentiated existence."]
+    DC["Difference + Continuance\n\nDistinctions persist\nbut nothing actually exists.\nRules for a game nobody plays."]
+
+    PDC["ALL THREE\n\nCoherent reality.\nThe Accord emerges here."]
+
+    P --> PD
+    D --> PD
+    P --> PC
+    C --> PC
+    D --> DC
+    C --> DC
+
+    PD --> PDC
+    PC --> PDC
+    DC --> PDC
+
+    PDC --> ACCORD["The Accord"]
+
+    classDef axiom fill:#493c61,color:#fff,stroke:#bca1df
+    classDef pair fill:#244b4b,color:#fff,stroke:#82c6bb
+    classDef all fill:#25354d,color:#fff,stroke:#91a9c9
+    classDef accord fill:#59452c,color:#fff,stroke:#d9b47d
+
+    class P,D,C axiom
+    class PD,PC,DC pair
+    class PDC all
+    class ACCORD accord

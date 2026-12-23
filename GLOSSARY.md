@@ -8,9 +8,9 @@ A reference of all terms used in The Concordance.
 |------|------------|
 | **The Whole** | The totality of existence. Every universe, domain, afterlife, timeline, law of nature, and thing that could meaningfully be said to exist. It has no exterior. |
 | **The Accord** | The coherence that emerges from the interaction of the three foundations. Not one universal physics textbook — different realities can have different laws, but they must be internally consistent. The Accord is not a governing body. It is a condition. |
-| **Presence** | The first foundation of existence. Something must exist to be distinguished. Logically prior to the Accord. |
-| **Difference** | The second foundation. Things must be capable of being distinct from one another. Logically prior to the Accord. |
-| **Continuance** | The third foundation. Things must have some form of persistence or relationship across change. Logically prior to the Accord. |
+| **Presence** | The first axiom of existence. Something must exist to be distinguished. Logically prior to the Accord. |
+| **Difference** | The second axiom of existence. Things must be capable of being distinct from one another. Logically prior to the Accord. |
+| **Continuance** | The third axiom of existence. Things must have some form of persistence or relationship across change. Logically prior to the Accord. |
 | **Worldfold** | An individual universe or self-contained reality. Contains its own causal history, spacetime (if applicable), matter, energy, and associated domains. |
 | **Course** | A particular timeline or history within a Worldfold. Can diverge from another Course without necessarily becoming a new Worldfold. |
 | **Cluster** | A collection of Worldfolds sharing some common origin, structure, or connection. Membership is not exclusive — a Worldfold may belong to more than one Cluster. |

@@ -2,7 +2,7 @@
 
 *The coherence that emerges from the foundations.*
 
-The three foundations — Presence, Difference, and Continuance — give rise to the Accord.
+The [The Three Axioms](axioms.md) — Presence, Difference, and Continuance — give rise to the Accord.
 
 The Accord is the coherence that emerges from their interaction. It is not one universal physics textbook. Different realities can have different physical laws, but their laws must still be internally consistent.
 
@@ -54,4 +54,4 @@ The Accord is not a police force. It is not an institution, a court, or a counci
 
 ---
 
-*See also: [The Whole](the-whole.md) · [Worldfolds](worldfolds.md) · [Glossary](../GLOSSARY.md)*
+*See also: [The Three Axioms](axioms.md) · [The Whole](the-whole.md) · [Worldfolds](worldfolds.md) · [Glossary](../GLOSSARY.md)*

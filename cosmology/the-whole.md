@@ -22,6 +22,8 @@ These are not gods, physical forces, or conscious beings. They are the foundatio
 
 The three foundations are logically prior to the Accord. They are not governed by it — they are what gives rise to it. The Accord is the coherence that emerges from their interaction.
 
+See [The Three Axioms](axioms.md) for the full treatment of each foundation.
+
 ## The Question of a Creator
 
 The Whole is not necessarily governed by a creator. There are two equally valid possibilities:
@@ -47,4 +49,4 @@ This question is deliberately unanswered. Some civilisations worship the First W
 
 ---
 
-*See also: [The Accord](the-accord.md) · [Identity and Continuance](identity-and-continuance.md) · [Glossary](../GLOSSARY.md) · [Principles](../PRINCIPLES.md)*
+*See also: [The Three Axioms](axioms.md) · [The Accord](the-accord.md) · [Identity and Continuance](identity-and-continuance.md) · [Glossary](../GLOSSARY.md) · [Principles](../PRINCIPLES.md)*

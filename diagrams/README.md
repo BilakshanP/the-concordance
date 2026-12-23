@@ -14,6 +14,10 @@ Entity classifications (Mortal, Ascendant, Sovereign, Principal) are orthogonal 
 
 "Domain" means a cosmological realm, not a physical dimension.
 
+## axioms.mmd
+
+The three axioms (Presence, Difference, Continuance) and their pairwise interactions. Shows what each pair produces without the third, and how all three together give rise to the Accord.
+
 ## accord-and-foundations.mmd
 
 Shows the correct metaphysical relationship: foundations -> Accord -> coherence. Includes the distinction between apparent violations (unfamiliar physics) and actual violations (true contradictions).

@@ -17,6 +17,7 @@ There is no single cosmic tree, no one god, and no one institution holding every
 | Section | Description | Link |
 |---------|-------------|------|
 | **The Whole** | The totality of existence, its possible creator, and the foundations | [cosmology/the-whole.md](cosmology/the-whole.md) |
+| **The Three Axioms** | Presence, Difference, and Continuance — the irreducible conditions of existence | [cosmology/axioms.md](cosmology/axioms.md) |
 | **The Accord** | The principles that permit coherent existence | [cosmology/the-accord.md](cosmology/the-accord.md) |
 | **Worldfolds** | Individual universes, their timelines, and clusters | [cosmology/worldfolds.md](cosmology/worldfolds.md) |
 | **The Between** | The space between realities and its route networks | [cosmology/the-between.md](cosmology/the-between.md) |
