@@ -31,7 +31,7 @@ There is no single cosmic tree, no one god, and no one institution holding every
 | **The Archive of Echoes** | Records of events across countless Courses | [structures/archive-of-echoes.md](structures/archive-of-echoes.md) |
 | **The Quiet Sea** | The vast region of the dead | [structures/quiet-sea.md](structures/quiet-sea.md) |
 | **The Hinge** | The temporal crossroads | [structures/the-hinge.md](structures/the-hinge.md) |
-| **Diagrams** | Mermaid diagrams of the cosmological structure | [diagrams/](diagrams/) |
+| **Diagrams** | Mermaid diagrams of the cosmological structure | [diagrams/README.md](diagrams/README.md) |
 | **Glossary** | All terms and definitions | [GLOSSARY.md](GLOSSARY.md) |
 | **Principles** | The ten inviolable rules | [PRINCIPLES.md](PRINCIPLES.md) |
 | **Open Questions** | Things deliberately left unanswered | [lore/open-questions.md](lore/open-questions.md) |

@@ -8,6 +8,15 @@ diagrams/rendered/*.png
 # Mermaid CLI temp files
 *.mmd.tmp
 
+# MkDocs
+docs/
+site/
+
+# Python / uv
+.venv/
+__pycache__/
+hello.py
+
 # macOS
 .DS_Store
 

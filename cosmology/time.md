@@ -49,4 +49,4 @@ This gives time travel genuine stakes: you might save someone, but you may not b
 
 ---
 
-*See also: [Worldfolds](worldfolds.md) · [The Hinge](../structures/the-hinge.md) · [Diagram](../diagrams/temporal-structure.mmd)*
+*See also: [Worldfolds](worldfolds.md) · [The Hinge](../structures/the-hinge.md)*

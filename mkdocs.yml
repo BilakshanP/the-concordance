@@ -1,0 +1,75 @@
+site_name: The Concordance
+site_description: An atlas of existence
+site_url: https://bilakshanp.github.io/the-concordance/
+
+docs_dir: docs
+site_dir: site
+
+theme:
+  name: material
+  palette:
+    - scheme: slate
+      primary: indigo
+      accent: deep purple
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+    - scheme: default
+      primary: indigo
+      accent: deep purple
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+
+nav:
+  - Home: README.md
+  - Glossary: GLOSSARY.md
+  - Principles: PRINCIPLES.md
+  - Cosmology:
+    - The Whole: cosmology/the-whole.md
+    - The Accord: cosmology/the-accord.md
+    - Worldfolds: cosmology/worldfolds.md
+    - The Between: cosmology/the-between.md
+    - Domains: cosmology/domains.md
+    - Time: cosmology/time.md
+    - Death and Beyond: cosmology/death-and-beyond.md
+    - Identity and Continuance: cosmology/identity-and-continuance.md
+  - Entities:
+    - Classifications: entities/classifications.md
+    - Sovereigns: entities/sovereigns.md
+    - Principals: entities/principals.md
+  - Structures:
+    - The Worldroot: structures/worldroot.md
+    - Archive of Echoes: structures/archive-of-echoes.md
+    - The Quiet Sea: structures/quiet-sea.md
+    - The Hinge: structures/the-hinge.md
+  - Diagrams: diagrams/README.md
+  - Lore:
+    - Open Questions: lore/open-questions.md
+    - Known Anomalies: lore/known-anomalies.md
+  - Contributing: CONTRIBUTING.md
+
+markdown_extensions:
+  - tables
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - toc:
+      permalink: true
+
+plugins:
+  - search

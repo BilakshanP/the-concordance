@@ -1,0 +1,62 @@
+name: Deploy Docs
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install mkdocs-material
+
+      - name: Build docs
+        env:
+          NO_MKDOCS_2_WARNING: 1
+        run: |
+          mkdir -p docs/cosmology docs/entities docs/structures docs/diagrams/rendered docs/lore
+          for f in README.md GLOSSARY.md PRINCIPLES.md CONTRIBUTING.md; do
+            [ -f "$f" ] && cp "$f" "docs/$f"
+          done
+          cp cosmology/*.md docs/cosmology/
+          cp entities/*.md docs/entities/
+          cp structures/*.md docs/structures/
+          cp diagrams/README.md docs/diagrams/
+          cp diagrams/rendered/*.svg docs/diagrams/rendered/
+          cp lore/*.md docs/lore/
+          mkdocs build
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

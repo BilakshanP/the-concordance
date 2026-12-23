@@ -73,6 +73,47 @@ clean:
     rm -rf "{{ diagrams_out }}"
     @echo "cleaned {{ diagrams_out }}/"
 
+# ─── Docs ─────────────────────────────────────────────────────────────────────
+
+# Build the docs site (output in site/)
+[group('docs')]
+docs-build:
+    #!/usr/bin/env bash
+    set -euo pipefail
+    rm -rf docs
+    mkdir -p docs/cosmology docs/entities docs/structures docs/diagrams/rendered docs/lore
+    for f in README.md GLOSSARY.md PRINCIPLES.md CONTRIBUTING.md; do
+        [ -f "$f" ] && cp "$f" "docs/$f"
+    done
+    cp cosmology/*.md docs/cosmology/
+    cp entities/*.md docs/entities/
+    cp structures/*.md docs/structures/
+    cp diagrams/README.md docs/diagrams/
+    cp diagrams/rendered/*.svg docs/diagrams/rendered/
+    cp lore/*.md docs/lore/
+    NO_MKDOCS_2_WARNING=1 uv run mkdocs build
+    rm -rf docs
+    echo "done — site built in site/"
+
+# Serve the docs locally with live reload
+[group('docs')]
+docs-serve:
+    #!/usr/bin/env bash
+    set -euo pipefail
+    rm -rf docs
+    mkdir -p docs/cosmology docs/entities docs/structures docs/diagrams/rendered docs/lore
+    for f in README.md GLOSSARY.md PRINCIPLES.md CONTRIBUTING.md; do
+        [ -f "$f" ] && cp "$f" "docs/$f"
+    done
+    cp cosmology/*.md docs/cosmology/
+    cp entities/*.md docs/entities/
+    cp structures/*.md docs/structures/
+    cp diagrams/README.md docs/diagrams/
+    cp diagrams/rendered/*.svg docs/diagrams/rendered/
+    cp lore/*.md docs/lore/
+    echo "serving at http://127.0.0.1:8000"
+    NO_MKDOCS_2_WARNING=1 uv run mkdocs serve
+
 # ─── Utilities ───────────────────────────────────────────────────────────────
 
 # List all pages with broken internal links
@@ -131,6 +172,8 @@ check-unicode:
         return if $File::Find::name =~ m{/\.git/};
         return if $File::Find::name =~ m{/\.temp-};
         return if $File::Find::name =~ m{/diagrams/rendered/};
+        return if $File::Find::name =~ m{/\.venv/};
+        return if $File::Find::name =~ m{/site/};
         return unless /\.(md|mmd|yml)$/ || $_ eq 'justfile' || $_ eq '.gitignore';
         push @files, $File::Find::name;
     }, '.');

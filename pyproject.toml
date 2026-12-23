@@ -1,0 +1,11 @@
+[project]
+name = "the-concordance"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "mkdocs-material>=9.8.3",
+]

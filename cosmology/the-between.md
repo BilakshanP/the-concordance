@@ -64,4 +64,4 @@ Being powerful does not mean being able to travel everywhere. Each network requi
 
 ---
 
-*See also: [Worldfolds](worldfolds.md) · [Domains](domains.md) · [The Worldroot](../structures/worldroot.md) · [Diagram](../diagrams/dimensional-networks.mmd)*
+*See also: [Worldfolds](worldfolds.md) · [Domains](domains.md) · [The Worldroot](../structures/worldroot.md)*
