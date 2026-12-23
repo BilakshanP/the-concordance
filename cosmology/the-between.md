@@ -15,6 +15,16 @@ The Between is not uniform. It contains regions with different properties:
 - Some are completely inaccessible.
 - Some contain ancient pathways built by civilisations that no longer exist.
 
+## Topology
+
+The Between is not one continuous ocean. It is a heterogeneous structure — some of its regions may be mutually inaccessible without specific transitions.
+
+A being traversing a Rootway cannot simply step sideways into a Dreamway. A Deepway may terminate in a region that has no connection to any Starway. The Between has native geography, even if that geography does not follow the spatial rules of any particular Worldfold.
+
+This means that mapping the Between is not simply a matter of drawing routes. It requires understanding which regions are connected, which are isolated, and what transitions exist between them. Some transitions may require specific artefacts, knowledge, or abilities. Others may be natural but rare.
+
+The island analogy holds: the ocean between islands is not one uniform body of water. It has currents, depths, shallows, and places where passage is impossible.
+
 ## Diagram
 
 ![The Between — Dimensional Networks](../diagrams/rendered/dimensional-networks.svg)
@@ -49,6 +59,8 @@ Being powerful does not mean being able to travel everywhere. Each network requi
 - Can new route networks form naturally, or are the five known types the only possibilities?
 - What happens to a being stranded in a turbulent region of the Between?
 - Are there native inhabitants of the Between itself?
+- Can someone transition from one route network to another while in the Between, or must they return to a Worldfold first?
+- Does the Between have a topology that can be mapped, or does its structure change?
 
 ---
 

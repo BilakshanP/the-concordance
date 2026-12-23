@@ -20,9 +20,10 @@ There is no single cosmic tree, no one god, and no one institution holding every
 | **The Accord** | The principles that permit coherent existence | [cosmology/the-accord.md](cosmology/the-accord.md) |
 | **Worldfolds** | Individual universes, their timelines, and clusters | [cosmology/worldfolds.md](cosmology/worldfolds.md) |
 | **The Between** | The space between realities and its route networks | [cosmology/the-between.md](cosmology/the-between.md) |
-| **Domains** | Dimensions that are not universes | [cosmology/domains.md](cosmology/domains.md) |
+| **Domains** | Distinct cosmological environments — not to be confused with physical dimensions | [cosmology/domains.md](cosmology/domains.md) |
 | **Time** | Temporal structures, the Hinge, and the consequences of time travel | [cosmology/time.md](cosmology/time.md) |
 | **Death and Beyond** | Continuance, dissolution, the Quiet, and the Havens | [cosmology/death-and-beyond.md](cosmology/death-and-beyond.md) |
+| **Identity and Continuance** | The Thread, the copy problem, and what makes someone the same individual | [cosmology/identity-and-continuance.md](cosmology/identity-and-continuance.md) |
 | **Entity Classifications** | Mortals, Ascendants, Sovereigns, and Principals | [entities/classifications.md](entities/classifications.md) |
 | **Sovereigns** | Beings with jurisdiction over domains, phenomena, or Worldfolds | [entities/sovereigns.md](entities/sovereigns.md) |
 | **Principals** | Entities linked to fundamental principles of existence | [entities/principals.md](entities/principals.md) |

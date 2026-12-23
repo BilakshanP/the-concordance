@@ -20,6 +20,8 @@ Three fundamental conditions make existence possible:
 
 These are not gods, physical forces, or conscious beings. They are the foundations of coherence. Even a universe with completely unfamiliar physics must obey some equivalent of them.
 
+The three foundations are logically prior to the Accord. They are not governed by it — they are what gives rise to it. The Accord is the coherence that emerges from their interaction.
+
 ## The Question of a Creator
 
 The Whole is not necessarily governed by a creator. There are two equally valid possibilities:
@@ -45,4 +47,4 @@ This question is deliberately unanswered. Some civilisations worship the First W
 
 ---
 
-*See also: [The Accord](the-accord.md) · [Glossary](../GLOSSARY.md) · [Principles](../PRINCIPLES.md)*
+*See also: [The Accord](the-accord.md) · [Identity and Continuance](identity-and-continuance.md) · [Glossary](../GLOSSARY.md) · [Principles](../PRINCIPLES.md)*

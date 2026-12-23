@@ -2,7 +2,21 @@
 
 *Powerful entities are defined by what they are, not merely by how powerful they appear.*
 
-## The Four Classifications
+## Classification Axes
+
+The classifications are not mutually exclusive levels. They are independent axes that answer different questions about a being:
+
+| Axis | Question | Classifications |
+|------|----------|-----------------|
+| **Nature** | What is the being's relationship with ordinary existence? | Mortal, Ascendant |
+| **Authority** | Does the being hold jurisdiction over something? | Sovereign |
+| **Principle** | Is the being linked to a fundamental aspect of existence? | Principal |
+
+A being can hold more than one classification. An Ascendant Sovereign rules a domain and has transcended mortal limits. A Mortal Sovereign holds jurisdiction without having transcended ordinary existence — a king, a guardian, a chosen custodian. A being could even be a Mortal Principal, deeply linked to a fundamental principle while still bound to a physical life.
+
+This avoids the usual problem where every new cosmic character has to be stronger than the last one. Nature, authority, reach, and understanding are separate axes.
+
+## Nature: Mortal and Ascendant
 
 ### Mortals
 
@@ -10,9 +24,9 @@ Beings whose existence is fundamentally tied to their native environment. They a
 
 ### Ascendants
 
-Beings that have transcended ordinary biological and physical limitations. They might be immortal, manipulate dimensions, or create pocket realities. An Ascendant is not necessarily wise, benevolent, or even aware of its own nature — only that it has exceeded the boundaries of mortal existence.
+Beings that have transcended ordinary biological and physical limitations. They might be immortal, manipulate domains, or create pocket realities. An Ascendant is not necessarily wise, benevolent, or even aware of its own nature — only that it has exceeded the boundaries of mortal existence.
 
-### Sovereigns
+## Authority: Sovereigns
 
 Beings with a recognised or self-established jurisdiction over something: a domain, a species, a natural phenomenon, an afterlife, or even an entire Worldfold.
 
@@ -20,7 +34,7 @@ A Sovereign of Death might have near-absolute power over death within a particul
 
 *See [Sovereigns](sovereigns.md) for details.*
 
-### Principals
+## Principle: Principals
 
 Rare entities that embody or are deeply linked to fundamental principles of existence. They might represent entropy, memory, causality, identity, or transformation.
 
@@ -39,16 +53,15 @@ This is a critical distinction.
 
 A god of storms could be more powerful than a king in almost every meaningful sense, yet have little authority over the oceans. A guardian of one Worldfold might be unable to enter another without permission or a suitable route.
 
-This avoids the usual problem where every new cosmic character has to be stronger than the last one. Strength, authority, reach, and understanding are separate axes.
-
 ## The Unmoored
 
-The Unmoored are not a classification but a category of condition. They are beings and structures that have lost their connection to their original Worldfold.
+The Unmoored are not a classification but a condition. They are beings and structures that have lost their connection to their original Worldfold.
 
 Some are refugees. Some are predators. Some are ancient enough to have forgotten where they came from.
 
 ## Established Principles
 
+- Classifications are orthogonal axes, not a hierarchy.
 - Power is not omnipotence. *(Rule 5)*
 - Access is not ownership. *(Rule 4)*
 - The system is older than its inhabitants. *(Rule 10)*
@@ -56,10 +69,11 @@ Some are refugees. Some are predators. Some are ancient enough to have forgotten
 ## Open Questions
 
 - Can a Mortal become a Principal, or must Principals arise from something other than biological life?
-- Is the boundary between Ascendant and Sovereign always clear?
 - Can a being hold jurisdiction it does not want?
 - What happens to the jurisdiction of a Sovereign that is destroyed?
+- Can a being lose a classification? Can an Ascendant become Mortal again?
+- Are there combinations of classifications that are inherently unstable?
 
 ---
 
-*See also: [Sovereigns](sovereigns.md) · [Principals](principals.md) · [Glossary](../GLOSSARY.md)*
+*See also: [Sovereigns](sovereigns.md) · [Principals](principals.md) · [Identity and Continuance](../cosmology/identity-and-continuance.md) · [Glossary](../GLOSSARY.md)*

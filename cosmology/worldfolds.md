@@ -26,6 +26,10 @@ A Cluster is what would ordinarily be called a multiverse — a collection of re
 
 There can be multiple Clusters. There is no reason to assume that every universe in existence belongs to one giant, neatly connected multiverse.
 
+Cluster membership is not exclusive. A Worldfold can belong to more than one Cluster, because a Cluster is defined by a particular structural relationship — a shared origin, a common set of physical laws, a connective network — not by exclusive ownership. Two Clusters can overlap through a shared Worldfold, or even share a Domain without sharing their constituent universes.
+
+This means a Cluster is not necessarily a sealed multiverse. It is a pattern of relationship, not a container.
+
 ## Established Principles
 
 - A Worldfold is self-contained and internally consistent. *(The Accord)*
@@ -37,7 +41,6 @@ There can be multiple Clusters. There is no reason to assume that every universe
 - What determines whether a Course divergence becomes a new Worldfold?
 - Can a Worldfold exist with no Courses — that is, with no temporal history at all?
 - Are Clusters natural formations, or do they result from some deeper structural relationship?
-- Can a Worldfold belong to more than one Cluster?
 
 ---
 

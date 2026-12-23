@@ -6,15 +6,32 @@ A reference of all terms used in The Concordance.
 
 | Term | Definition |
 |------|------------|
-| **The Whole** | The totality of existence. Every universe, dimension, afterlife, timeline, law of nature, and thing that could meaningfully be said to exist. It has no exterior. |
-| **The Accord** | The collection of principles that allow things to remain coherent. Not one universal physics textbook — different realities can have different laws, but they must be internally consistent. |
-| **Presence** | The first foundation of existence. Something must exist to be distinguished. |
-| **Difference** | The second foundation. Things must be capable of being distinct from one another. |
-| **Continuance** | The third foundation. Things must have some form of persistence or relationship across change. Also refers to the surviving pattern of a being after death. |
-| **Worldfold** | An individual universe or self-contained reality. Contains its own causal history, spacetime (if applicable), matter, energy, and associated dimensions. |
+| **The Whole** | The totality of existence. Every universe, domain, afterlife, timeline, law of nature, and thing that could meaningfully be said to exist. It has no exterior. |
+| **The Accord** | The coherence that emerges from the interaction of the three foundations. Not one universal physics textbook — different realities can have different laws, but they must be internally consistent. The Accord is not a governing body. It is a condition. |
+| **Presence** | The first foundation of existence. Something must exist to be distinguished. Logically prior to the Accord. |
+| **Difference** | The second foundation. Things must be capable of being distinct from one another. Logically prior to the Accord. |
+| **Continuance** | The third foundation. Things must have some form of persistence or relationship across change. Logically prior to the Accord. |
+| **Worldfold** | An individual universe or self-contained reality. Contains its own causal history, spacetime (if applicable), matter, energy, and associated domains. |
 | **Course** | A particular timeline or history within a Worldfold. Can diverge from another Course without necessarily becoming a new Worldfold. |
-| **Cluster** | A collection of Worldfolds sharing some common origin, structure, or connection. Equivalent to what is commonly called a multiverse. There can be multiple Clusters. |
-| **The Between** | The region or condition through which boundaries between realities can sometimes be crossed. Not a universe — more like the ocean between islands. |
+| **Cluster** | A collection of Worldfolds sharing some common origin, structure, or connection. Membership is not exclusive — a Worldfold may belong to more than one Cluster. |
+| **The Between** | The region or condition through which boundaries between realities can sometimes be crossed. Not a universe, not necessarily continuous — a heterogeneous structure with regions that may be mutually inaccessible. |
+
+## Dimension vs Domain
+
+| Term | Definition |
+|------|------------|
+| **Dimension** | A degree or axis of physical or mathematical structure. Spatial dimensions, temporal dimensions, additional axes in exotic physics. Refers to the geometry and physics of a reality, not to a separate realm. |
+| **Domain** | A distinct cosmological environment or realm. Not a universe, but a self-contained place with its own properties, inhabitants, and rules. What other settings often call "dimensions" (the Quantum Realm, the Dark Dimension, the Mirror Dimension) are Domains in the Concordance. |
+
+A Domain can have its own dimensions without being a separate universe. Use "domain travel" when referring to movement between realms. Reserve "dimensional" for actual physical or mathematical axes.
+
+## Domain Classifications
+
+| Term | Definition |
+|------|------------|
+| **Attached Domain** | A domain associated with one particular Worldfold. May collapse if that Worldfold is destroyed. |
+| **Shared Domain** | A domain connected to multiple Worldfolds. Has its own native inhabitants, geography, and rules. |
+| **Detached Domain** | A domain with no natural connection to a particular Worldfold. Almost like an island in deeper existence. |
 
 ## Route Networks
 
@@ -26,20 +43,12 @@ A reference of all terms used in The Concordance.
 | **Arches** | Artificial portals constructed using technology or magic. |
 | **Deepways** | Rare passages through detached or otherwise unreachable domains. |
 
-## Domains
+## Identity and Death
 
 | Term | Definition |
 |------|------------|
-| **Domain** | A dimension that is not necessarily a universe. Classified by its relationship to Worldfolds. |
-| **Attached Domain** | A dimension associated with one particular Worldfold. May collapse if that Worldfold is destroyed. |
-| **Shared Domain** | A dimension connected to multiple Worldfolds. Has its own native inhabitants, geography, and rules. |
-| **Detached Domain** | A dimension with no natural connection to a particular Worldfold. Almost like an island in deeper existence. |
-
-## Death and Transition
-
-| Term | Definition |
-|------|------------|
-| **Continuance** *(personal)* | The pattern made of identity, memory, experience, and whatever underlying element makes a being that particular individual. Loosens when the body dies. |
+| **Continuance** *(personal)* | The pattern made of identity, memory, experience, and the Thread — whatever underlying element makes a being that particular individual. Loosens when the body dies. |
+| **The Thread** | The irreducible continuity of an individual identity through change. Not necessarily a soul in the religious sense. Copies can share memories and characteristics, but they do not share one Thread after separation. |
 | **Dissolution** | The gradual loss of coherence of an individual pattern, returning to the deeper fabric of existence. The person is no longer distinct. |
 | **The Quiet** | A neutral region where surviving Continuances can exist without belonging to a particular afterlife or deity. |
 | **Haven** | A distinct afterlife domain. Some are associated with gods, religions, civilisations, or species. Others predate known religions. |
@@ -53,14 +62,16 @@ A reference of all terms used in The Concordance.
 
 ## Entities
 
+Entity classifications are orthogonal axes, not mutually exclusive levels. A being can hold more than one classification simultaneously.
+
 | Term | Definition |
 |------|------------|
-| **Mortal** | A being whose existence is fundamentally tied to its native environment. |
-| **Ascendant** | A being that has transcended ordinary biological and physical limitations. May be immortal, manipulate dimensions, or create pocket realities. |
-| **Sovereign** | A being with a recognised or self-established jurisdiction over something: a domain, a species, a natural phenomenon, an afterlife, or an entire Worldfold. |
-| **Principal** | A rare entity that embodies or is deeply linked to fundamental principles of existence — entropy, memory, causality, identity, or transformation. |
+| **Mortal** | A being whose existence is fundamentally tied to its native environment. Born within a Worldfold and subject to its physical laws, its temporal structure, and its death. Describes a being's *nature*. |
+| **Ascendant** | A being that has transcended ordinary biological and physical limitations. May be immortal, manipulate domains, or create pocket realities. Describes a being's *nature*. |
+| **Sovereign** | A being with a recognised or self-established jurisdiction over something: a domain, a species, a natural phenomenon, an afterlife, or an entire Worldfold. Describes a being's *authority*. |
+| **Principal** | A rare entity that embodies or is deeply linked to fundamental principles of existence — such as entropy, memory, causality, identity, or transformation. Describes a being's *relationship with existence itself*. |
 | **The First Witness** | The hypothetical creator. May have initiated the first distinction and given existence its initial coherence. If it exists, it is not outside the Whole. |
-| **The Unmoored** | Beings and structures that have lost their connection to their original Worldfold. Some are refugees, some predators, some ancient enough to have forgotten where they came from. |
+| **The Unmoored** | A condition, not a classification. Beings and structures that have lost their connection to their original Worldfold. Some are refugees, some predators, some ancient enough to have forgotten where they came from. |
 
 ## Concepts
 

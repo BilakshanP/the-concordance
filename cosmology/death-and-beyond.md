@@ -2,9 +2,11 @@
 
 *Death is a transition, not a switch.*
 
-Every living being has a Continuance: a pattern made of identity, memory, experience, and whatever underlying element makes it that particular individual.
+Every living being has a Continuance: a pattern made of identity, memory, experience, and the Thread — the irreducible continuity of that particular individual.
 
 When the body dies, this pattern begins to loosen.
+
+*See [Identity and Continuance](identity-and-continuance.md) for the full treatment of what makes someone the same individual.*
 
 ## The Three Outcomes
 
@@ -34,7 +36,7 @@ The Quiet Sea is the vast region associated with the transition of Continuances 
 
 Resurrection is possible, but difficult. The longer a Continuance remains dissolved, the harder it becomes to restore the original individual.
 
-Reconstructing their memories is not necessarily the same as bringing *them* back.
+Resurrection requires not just the reconstruction of a pattern, but the recovery of the Thread. Reconstructing memories alone does not bring *them* back — it creates a new being with old memories.
 
 This gives death weight without making it an absolute, arbitrary rule.
 
@@ -53,4 +55,4 @@ This gives death weight without making it an absolute, arbitrary rule.
 
 ---
 
-*See also: [The Quiet Sea](../structures/quiet-sea.md) · [Entity Classifications](../entities/classifications.md) · [Glossary](../GLOSSARY.md)*
+*See also: [Identity and Continuance](identity-and-continuance.md) · [The Quiet Sea](../structures/quiet-sea.md) · [Entity Classifications](../entities/classifications.md) · [Glossary](../GLOSSARY.md)*

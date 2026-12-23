@@ -1,10 +1,21 @@
 # The Accord
 
-*The principles that permit coherent existence.*
+*The coherence that emerges from the foundations.*
 
 The three foundations — Presence, Difference, and Continuance — give rise to the Accord.
 
-The Accord is the collection of principles that allow things to remain coherent. It is not one universal physics textbook. Different realities can have different physical laws, but their laws must still be internally consistent.
+The Accord is the coherence that emerges from their interaction. It is not one universal physics textbook. Different realities can have different physical laws, but their laws must still be internally consistent.
+
+## Relationship to the Foundations
+
+The foundations are logically prior to the Accord. They are not governed by it — they are what makes it possible.
+
+- The foundations define the conditions under which anything can exist.
+- The Accord is the consequence: the requirement that those conditions produce coherent realities rather than contradictions.
+
+This means local realities can experience apparent violations, instability, or incompatible rules — without the Accord itself being broken. Something that looks contradictory to an observer may simply be a consequence of unfamiliar physics, not a violation of coherence.
+
+The distinction between an actual contradiction and an apparent one is important. The Accord prevents the former. It does not prevent the latter.
 
 ## What the Accord Permits
 
@@ -25,13 +36,15 @@ The Accord is not a police force. It is not an institution, a court, or a counci
 
 ## Established Principles
 
+- The three foundations are logically prior to the Accord.
+- The Accord emerges from the foundations; it does not govern them.
 - Different realities may have entirely different physics, but each must be internally consistent.
 - The Accord is a condition of coherence, not a governing body.
-- It emerges from the three foundations and applies to the entire Whole.
+- Apparent violations are not actual violations.
 
 ## Open Questions
 
-- Can the Accord be violated locally? What would a violation look like?
+- Can the Accord be violated locally? What would a true violation look like, as opposed to an apparent one?
 - Are there entities or structures that exist at the edge of the Accord's coherence?
 - If a Worldfold's internal laws become inconsistent, does it collapse or does it transform?
 

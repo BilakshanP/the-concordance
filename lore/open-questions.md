@@ -13,7 +13,7 @@ These questions preserve room for discovery. They are not gaps or errors — the
 
 ## The Accord
 
-- Can the Accord be violated locally? What would a violation look like?
+- Can the Accord be violated locally? What would a true violation look like, as opposed to an apparent one?
 - Are there entities or structures that exist at the edge of the Accord's coherence?
 - If a Worldfold's internal laws become inconsistent, does it collapse or transform?
 
@@ -22,7 +22,7 @@ These questions preserve room for discovery. They are not gaps or errors — the
 - What determines whether a Course divergence becomes a new Worldfold?
 - Can a Worldfold exist with no Courses — no temporal history at all?
 - Are Clusters natural formations, or do they result from deeper structural relationships?
-- Can a Worldfold belong to more than one Cluster?
+- What happens at the boundary where two Clusters overlap through a shared Worldfold?
 
 ## The Between
 
@@ -30,6 +30,8 @@ These questions preserve room for discovery. They are not gaps or errors — the
 - Can new route networks form naturally, or are the five known types the only possibilities?
 - What happens to a being stranded in a turbulent region of the Between?
 - Are there native inhabitants of the Between itself?
+- Can someone transition from one route network to another while in the Between, or must they return to a Worldfold first?
+- Does the Between have a topology that can be mapped, or does its structure change?
 
 ## Domains
 
@@ -44,6 +46,15 @@ These questions preserve room for discovery. They are not gaps or errors — the
 - What happens when two Worldfolds with incompatible temporal structures share a domain?
 - Can a Course be truly destroyed, or does it always persist somewhere?
 
+## Identity and Continuance
+
+- Is the Thread a consequence of the three foundations, or something independent?
+- Can the Thread be observed, measured, or detected?
+- Can a being exist without a Thread — as pure pattern with no irreducible identity?
+- What happens to the Thread of a being that enters Dissolution? Does it dissipate, or does it return to something deeper?
+- Can two Threads merge, or only branch?
+- Does the First Witness have a Thread?
+
 ## Death and Beyond
 
 - Is Dissolution truly irreversible?
@@ -54,9 +65,10 @@ These questions preserve room for discovery. They are not gaps or errors — the
 ## Entities
 
 - Can a Mortal become a Principal?
-- Is the boundary between Ascendant and Sovereign always clear?
 - Can a being hold jurisdiction it does not want?
 - What happens to the jurisdiction of a Sovereign that is destroyed?
+- Can a being lose a classification? Can an Ascendant become Mortal again?
+- Are there combinations of classifications that are inherently unstable?
 - How many Principals can exist for the same principle?
 - Can a Principal be destroyed without affecting its linked principle?
 
