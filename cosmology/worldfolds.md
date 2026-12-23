@@ -33,8 +33,8 @@ This means a Cluster is not necessarily a sealed multiverse. It is a pattern of 
 ## Established Principles
 
 - A Worldfold is self-contained and internally consistent. *(The Accord)*
-- Destroying a Worldfold does not automatically destroy everything associated with it. *(Rule 6)*
-- Not all Worldfolds are connected to each other. *(Rule 2)*
+- Destroying a Worldfold does not automatically destroy everything associated with it. [*(Rule 6)*](../PRINCIPLES.md#6-destruction-has-a-defined-scope)
+- Not all Worldfolds are connected to each other. [*(Rule 2)*](../PRINCIPLES.md#2-existence-does-not-imply-connectivity)
 
 ## Open Questions
 

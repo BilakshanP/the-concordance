@@ -49,9 +49,9 @@ Being powerful does not mean being able to travel everywhere. Each network requi
 
 ## Established Principles
 
-- Travel requires a mechanism. *(Rule 7)*
-- Existence does not imply connectivity. *(Rule 2)*
-- Access is not ownership. *(Rule 4)*
+- Travel requires a mechanism. [*(Rule 7)*](../PRINCIPLES.md#7-travel-requires-a-mechanism)
+- Existence does not imply connectivity. [*(Rule 2)*](../PRINCIPLES.md#2-existence-does-not-imply-connectivity)
+- Access is not ownership. [*(Rule 4)*](../PRINCIPLES.md#4-access-is-not-ownership)
 
 ## Open Questions
 

@@ -36,8 +36,8 @@ This gives time travel genuine stakes: you might save someone, but you may not b
 
 ## Established Principles
 
-- The past is not automatically editable. *(Rule 8)*
-- Knowledge is incomplete. *(Rule 9)*
+- The past is not automatically editable. [*(Rule 8)*](../PRINCIPLES.md#8-the-past-is-not-automatically-editable)
+- Knowledge is incomplete. [*(Rule 9)*](../PRINCIPLES.md#9-knowledge-is-incomplete)
 - Each Worldfold has its own temporal structure independent of others.
 
 ## Open Questions

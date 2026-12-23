@@ -46,9 +46,9 @@ This gives death weight without making it an absolute, arbitrary rule.
 
 ## Established Principles
 
-- Destruction has a defined scope — death of the body does not automatically mean erasure of the Continuance. *(Rule 6)*
-- Knowledge is incomplete — no one has a complete understanding of what lies beyond. *(Rule 9)*
-- The system is older than its inhabitants — death and transition existed before any religion or god. *(Rule 10)*
+- Destruction has a defined scope — death of the body does not automatically mean erasure of the Continuance. [*(Rule 6)*](../PRINCIPLES.md#6-destruction-has-a-defined-scope)
+- Knowledge is incomplete — no one has a complete understanding of what lies beyond. [*(Rule 9)*](../PRINCIPLES.md#9-knowledge-is-incomplete)
+- The system is older than its inhabitants — death and transition existed before any religion or god. [*(Rule 10)*](../PRINCIPLES.md#10-the-system-is-older-than-its-inhabitants)
 
 ## Open Questions
 

@@ -40,9 +40,9 @@ There is no automatic rule that destroying a universe destroys every dimension a
 
 ## Established Principles
 
-- Dimensions are not automatically universes. *(Rule 3)*
-- Access is not ownership. *(Rule 4)*
-- Destruction has a defined scope. *(Rule 6)*
+- Dimensions are not automatically universes. [*(Rule 3)*](../PRINCIPLES.md#3-dimensions-are-not-automatically-universes)
+- Access is not ownership. [*(Rule 4)*](../PRINCIPLES.md#4-access-is-not-ownership)
+- Destruction has a defined scope. [*(Rule 6)*](../PRINCIPLES.md#6-destruction-has-a-defined-scope)
 
 ## Open Questions
 
