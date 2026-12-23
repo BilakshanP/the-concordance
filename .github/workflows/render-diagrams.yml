@@ -4,6 +4,8 @@ on:
   push:
     paths:
       - 'diagrams/**/*.mmd'
+      - '.github/workflows/render-diagrams.yml'
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -13,15 +15,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
           node-version: '22'
 
+      - name: Install Chromium dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y chromium-browser
+
       - name: Render .mmd to SVG
         run: |
+          echo '{"args":["--no-sandbox","--disable-setuid-sandbox"]}' > /tmp/puppeteer-config.json
           find diagrams -name '*.mmd' | while IFS= read -r src; do
             rel="${src#diagrams/}"
             name="${rel%.mmd}"
@@ -33,6 +41,7 @@ jobs:
               -o "$out" \
               -t dark \
               -b transparent \
+              -p /tmp/puppeteer-config.json \
               --quiet
           done
 
@@ -40,7 +49,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add diagrams/rendered/**/*.svg diagrams/rendered/*.svg
+          git add 'diagrams/rendered/'
           if git diff --cached --quiet; then
             echo "No changes to commit"
           else
