@@ -27,7 +27,7 @@ The island analogy holds: the ocean between islands is not one uniform body of w
 
 ## Diagram
 
-![The Between — Dimensional Networks](../diagrams/rendered/dimensional-networks.svg)
+![The Between — Domain Networks](../diagrams/rendered/domain-networks.svg)
 
 ## Route Networks
 

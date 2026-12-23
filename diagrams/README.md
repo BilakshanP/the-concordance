@@ -26,7 +26,7 @@ Shows the correct metaphysical relationship: axioms -> Accord -> coherence. Incl
 
 How time works within a Worldfold. Courses branch from origin events. The Hinge allows observation and entry into other Courses. Time travel creates new Courses rather than rewriting existing ones (Rule 8).
 
-## dimensional-networks.mmd
+## domain-networks.mmd
 
 The five route networks in the Between and how they connect to Worldfolds and Domains. Each network requires different knowledge or capabilities. The Between is heterogeneous — regions may be mutually inaccessible.
 

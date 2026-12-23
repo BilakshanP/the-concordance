@@ -2,7 +2,7 @@
 
 *The totality of existence.*
 
-The Whole is everything that is. Every universe, dimension, afterlife, timeline, law of nature, and thing that could meaningfully be said to exist.
+The Whole is everything that is. Every universe, Domain, afterlife, timeline, law of nature, and thing that could meaningfully be said to exist.
 
 It is not a place. It has no coordinates, no physical boundary, and no exterior.
 

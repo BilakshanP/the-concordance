@@ -10,9 +10,9 @@ Not even the creator, should one exist. The Whole is the totality of existence. 
 
 Two things can exist without a route between them. Something can be part of the Whole without being spatially connected to anything else inside it.
 
-## 3. Dimensions are not automatically universes
+## 3. Domains are not automatically universes
 
-They have their own classifications and relationships. An Attached Domain is not a Worldfold. A Shared Domain is not a Cluster.
+A Domain is a distinct cosmological environment — not a universe. Domains have their own classifications and relationships. An Attached Domain is not a Worldfold. A Shared Domain is not a Cluster. A Worldfold can exist with zero Domains, and a Domain can exist without belonging to any Worldfold.
 
 ## 4. Access is not ownership
 
@@ -24,7 +24,7 @@ Every powerful entity has limitations, even if those limitations are poorly unde
 
 ## 6. Destruction has a defined scope
 
-Destroying a Worldfold does not automatically erase every connected domain, Haven, or detached structure. A dimension's relationship with a universe determines what happens to it when that universe is destroyed.
+Destroying a Worldfold does not automatically erase every connected Domain, Haven, or detached structure. A Domain's relationship with a Worldfold determines what happens to it when that Worldfold is destroyed.
 
 ## 7. Travel requires a mechanism
 
