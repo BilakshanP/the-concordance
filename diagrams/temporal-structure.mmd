@@ -1,4 +1,7 @@
+%% The Concordance: Temporal Structure
+
 flowchart TB
+
     WF["A Worldfold"]
 
     WF --> ORIGIN["Origin Event"]
@@ -7,13 +10,13 @@ flowchart TB
     CA --> CC["Course γ"]
 
     HINGE["The Hinge"]
-    LHINGE["Local Hinge"]
 
     CA -. "observable from" .-> HINGE
     CB -. "observable from" .-> HINGE
     CC -. "observable from" .-> HINGE
     HINGE -. "can enter" .-> CA
 
+    LHINGE["Local Hinge"]
     LHINGE -. "thin boundary" .-> CB
 
     TRAVEL["Time Travel"]

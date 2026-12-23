@@ -6,6 +6,10 @@ The three foundations — Presence, Difference, and Continuance — give rise to
 
 The Accord is the coherence that emerges from their interaction. It is not one universal physics textbook. Different realities can have different physical laws, but their laws must still be internally consistent.
 
+## Diagram
+
+![The Accord and its Foundations](../diagrams/rendered/accord-and-foundations.svg)
+
 ## Relationship to the Foundations
 
 The foundations are logically prior to the Accord. They are not governed by it — they are what makes it possible.

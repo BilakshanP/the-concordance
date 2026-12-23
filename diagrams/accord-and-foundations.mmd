@@ -1,0 +1,38 @@
+%% The Concordance: The Accord and its Foundations
+
+flowchart TB
+
+    PRES["Presence\n(something must exist)"]
+    DIFF["Difference\n(things must be distinct)"]
+    CONT["Continuance\n(things must persist)"]
+
+    PRES --> ACCORD["The Accord"]
+    DIFF --> ACCORD
+    CONT --> ACCORD
+
+    ACCORD --> COHERENCE["Internal consistency\nrequired per reality"]
+    ACCORD --> VARIETY["Different realities\nmay have different laws"]
+    ACCORD --> NO_CONTRA["Arbitrary contradictions\nprevented"]
+
+    VARIETY --> EX1["Familiar spacetime\nand matter"]
+    VARIETY --> EX2["Seven spatial dimensions\nno gravity"]
+    VARIETY --> EX3["Magic as a\nfundamental interaction"]
+    VARIETY --> EX4["No linear time"]
+
+    APPARENT["Apparent violation\n(unfamiliar physics)"]
+    ACTUAL["Actual violation\n(true contradiction)"]
+
+    COHERENCE -. "does not prevent" .-> APPARENT
+    NO_CONTRA -. "prevents" .-> ACTUAL
+
+    classDef foundation fill:#493c61,color:#fff,stroke:#bca1df
+    classDef accord fill:#25354d,color:#fff,stroke:#91a9c9
+    classDef product fill:#244b4b,color:#fff,stroke:#82c6bb
+    classDef example fill:#2a2a2a,color:#aaa,stroke:#555
+    classDef violation fill:#59452c,color:#fff,stroke:#d9b47d
+
+    class PRES,DIFF,CONT foundation
+    class ACCORD accord
+    class COHERENCE,VARIETY,NO_CONTRA product
+    class EX1,EX2,EX3,EX4 example
+    class APPARENT,ACTUAL violation

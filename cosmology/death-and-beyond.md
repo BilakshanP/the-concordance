@@ -8,6 +8,10 @@ When the body dies, this pattern begins to loosen.
 
 *See [Identity and Continuance](identity-and-continuance.md) for the full treatment of what makes someone the same individual.*
 
+## Diagram
+
+![Death and Beyond](../diagrams/rendered/death-and-beyond.svg)
+
 ## The Three Outcomes
 
 What happens next depends on the being and the circumstances.

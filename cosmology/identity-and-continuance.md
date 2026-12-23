@@ -4,6 +4,10 @@
 
 This is perhaps the most philosophically important question in the Concordance. Its answer has consequences for death, resurrection, time travel, alternate selves, and even the nature of the First Witness.
 
+## Diagram
+
+![Identity and Continuance — The Thread](../diagrams/rendered/identity-and-continuance.svg)
+
 ## The Thread
 
 Every living being's Continuance contains an irreducible component: the Thread.

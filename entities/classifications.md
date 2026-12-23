@@ -2,6 +2,10 @@
 
 *Powerful entities are defined by what they are, not merely by how powerful they appear.*
 
+## Diagram
+
+![Entity Classifications — Orthogonal Axes](../diagrams/rendered/entity-classifications.svg)
+
 ## Classification Axes
 
 The classifications are not mutually exclusive levels. They are independent axes that answer different questions about a being:

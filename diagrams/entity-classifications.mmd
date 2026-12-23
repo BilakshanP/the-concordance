@@ -1,0 +1,54 @@
+%% The Concordance: Entity Classifications
+
+flowchart TB
+
+    ENT["Entity"]
+
+    ENT --> NAT["Nature"]
+    ENT --> AUTH["Authority"]
+    ENT --> PRINC["Principle"]
+
+    NAT --> MORT["Mortal"]
+    NAT --> ASC["Ascendant"]
+
+    AUTH --> SOV["Sovereign"]
+
+    PRINC --> PRI["Principal"]
+
+    EX1["Ascendant Sovereign"]
+    EX2["Mortal Sovereign"]
+    EX3["Ascendant Principal"]
+    EX4["Mortal Principal"]
+
+    ASC -. "e.g." .-> EX1
+    MORT -. "e.g." .-> EX2
+    ASC -. "e.g." .-> EX3
+    MORT -. "e.g." .-> EX4
+    SOV -. "e.g." .-> EX1
+    SOV -. "e.g." .-> EX2
+    PRI -. "e.g." .-> EX3
+    PRI -. "e.g." .-> EX4
+
+    UNM["The Unmoored"]
+    ENT -. "condition" .-> UNM
+
+    POW["Power: what you can do"]
+    JUR["Jurisdiction: where and over what"]
+    ENT --> POW
+    ENT --> JUR
+
+    classDef axis fill:#25354d,color:#fff,stroke:#91a9c9
+    classDef nature fill:#244b4b,color:#fff,stroke:#82c6bb
+    classDef authority fill:#59452c,color:#fff,stroke:#d9b47d
+    classDef principle fill:#493c61,color:#fff,stroke:#bca1df
+    classDef example fill:#2a2a2a,color:#aaa,stroke:#555
+    classDef condition fill:#49334b,color:#fff,stroke:#c49bc9
+    classDef concept fill:#1a1a2e,color:#8a8a8a,stroke:#444
+
+    class ENT axis
+    class NAT,MORT,ASC nature
+    class AUTH,SOV authority
+    class PRINC,PRI principle
+    class EX1,EX2,EX3,EX4 example
+    class UNM condition
+    class POW,JUR concept

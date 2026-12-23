@@ -1,0 +1,51 @@
+%% The Concordance: Identity and Continuance
+
+flowchart TB
+
+    CONT["Continuance"]
+
+    CONT --> MEM["Memory"]
+    CONT --> EXP["Experience"]
+    CONT --> THR["The Thread"]
+
+    THR --> RULE1["Cannot be divided"]
+    THR --> RULE2["Can only branch"]
+    THR --> RULE3["Persists through change"]
+
+    ORIG["Original Being"]
+    COPY_A["Copy A"]
+    COPY_B["Copy B"]
+
+    ORIG --> |"copied"| COPY_A
+    ORIG --> |"copied"| COPY_B
+
+    COPY_A -.- SHARED["Shared history\nup to separation"]
+    COPY_B -.- SHARED
+
+    COPY_A --> THR_A["Thread A"]
+    COPY_B --> THR_B["Thread B"]
+
+    THR_A -.- DISTINCT["Two distinct individuals\nafter separation"]
+    THR_B -.- DISTINCT
+
+    C_DEATH["Death"]
+    C_DEATH --> THREAD_OK["Thread persists\nrestoration possible"]
+    C_DEATH --> THREAD_GONE["Thread lost\nnew being with old memories"]
+
+    C_TIME["Time Travel"]
+    C_TIME --> DIVERGE["Shared Thread up to divergence"]
+    C_TIME --> TWO["Both are real, both are distinct"]
+
+    classDef identity fill:#493c61,color:#fff,stroke:#bca1df
+    classDef component fill:#244b4b,color:#fff,stroke:#82c6bb
+    classDef rule fill:#25354d,color:#fff,stroke:#91a9c9
+    classDef copy fill:#59452c,color:#fff,stroke:#d9b47d
+    classDef consequence fill:#2a2a2a,color:#aaa,stroke:#555
+    classDef scenario fill:#49334b,color:#fff,stroke:#c49bc9
+
+    class CONT identity
+    class MEM,EXP,THR component
+    class RULE1,RULE2,RULE3 rule
+    class ORIG,COPY_A,COPY_B,SHARED,THR_A,THR_B,DISTINCT copy
+    class THREAD_OK,THREAD_GONE,DIVERGE,TWO consequence
+    class C_DEATH,C_TIME scenario
