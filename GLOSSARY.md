@@ -94,7 +94,7 @@ A Domain can have its own dimensions without being a separate universe.
 | [**The Thread**](cosmology/identity-and-continuance.md#the-thread) | The irreducible continuity of an individual identity through change. Not necessarily a soul in the religious sense. Cannot be divided, only branched. Copies can share memories and characteristics, but they do not share one Thread after separation. |
 | [**The Copy Problem**](cosmology/identity-and-continuance.md#the-copy-problem) | A perfect copy shares history with the original up to the moment of separation. After that, they are two distinct individuals with separate Threads. The question "which one is the original?" is a category error. |
 | [**Dissolution**](cosmology/death-and-beyond.md#dissolution) | The gradual loss of coherence of an individual pattern, returning to the deeper fabric of existence. The person is no longer distinct. |
-| [**The Quiet**](cosmology/death-and-beyond.md#the-quiet) | A neutral region where surviving Continuances can exist without belonging to a particular afterlife or deity. Located within the Quiet Sea. |
+| [**The Quiet**](cosmology/death-and-beyond.md#the-quiet) | A neutral region where surviving Personal Continuances can exist without belonging to a particular afterlife or deity. Located within the Quiet Sea. |
 | [**Haven**](cosmology/death-and-beyond.md#havens) | A distinct afterlife Domain with specific entry conditions. Some are associated with gods, religions, civilisations, or species. Others predate known religions. Reachable through the Quiet Sea. |
 
 ## Temporal Structures
@@ -124,5 +124,5 @@ Entity classifications are orthogonal axes, not mutually exclusive levels. A bei
 |------|------------|
 | [**The Worldroot**](structures/worldroot.md) | A massive network of Rootways connecting many Worldfolds. Resembles a tree because its routes branch and reconnect. Its origins are unknown. |
 | [**The Archive of Echoes**](structures/archive-of-echoes.md) | A structure in the Between containing records of events from across countless Courses. Records may be incomplete, contradictory, or deliberately altered. |
-| [**The Quiet Sea**](structures/quiet-sea.md) | A vast region associated with the transition of Continuances after death. Contains the Quiet and routes to many Havens. Inhabited by beings that guide, capture, protect, or exploit the dead. Its classification — whether it is a region of the Between, a Domain, or something else — is unresolved. |
+| [**The Quiet Sea**](structures/quiet-sea.md) | A vast region associated with the transition of Personal Continuances after death. Contains the Quiet and routes to many Havens. Inhabited by beings that guide, capture, protect, or exploit the dead. Its classification — whether it is a region of the Between, a Domain, or something else — is unresolved. |
 | [**The Hinge**](structures/the-hinge.md) | A temporal crossroads where some Courses can be observed and accessed. See Temporal Structures above. |

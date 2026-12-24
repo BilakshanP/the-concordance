@@ -2,7 +2,7 @@
 
 *The vast region of the dead.*
 
-The Quiet Sea is a vast region associated with the transition of Continuances after death. It contains the routes to many Havens and is a crossroads for the dead.
+The Quiet Sea is a vast region associated with the transition of Personal Continuances after death. It contains the routes to many Havens and is a crossroads for the dead.
 
 ## Properties
 
@@ -14,10 +14,10 @@ The Quiet Sea is a vast region associated with the transition of Continuances af
 
 The Quiet Sea's inhabitants are diverse:
 
-- **Guides** — beings that help Continuances reach their intended Havens.
+- **Guides** — beings that help Personal Continuances reach their intended Havens.
 - **Wardens** — beings that guard particular routes or regions.
-- **Predators** — beings that consume, trap, or exploit Continuances.
-- **Drifters** — Continuances that have not yet reached a destination and may never do so.
+- **Predators** — beings that consume, trap, or exploit Personal Continuances.
+- **Drifters** — Personal Continuances that have not yet reached a destination and may never do so.
 
 ## Relationship to Havens
 

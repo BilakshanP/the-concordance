@@ -10,7 +10,7 @@ This is perhaps the most philosophically important question in the Concordance. 
 
 ## The Thread
 
-Every living being's Continuance contains an irreducible component: the Thread.
+Every living being's Personal Continuance contains an irreducible component: the Thread.
 
 The Thread is the continuity of an individual identity through change. It is not necessarily a soul in the religious sense. It is not a physical object, a particle, or a substance. It is whatever makes a particular being *that* being across the full span of its existence.
 
@@ -24,19 +24,19 @@ Both.
 
 And neither.
 
-Each copy has an identical history up to the moment of separation. But after that moment, they do not share one Thread. They are two distinct individuals with a shared past, diverging from a common point — much like two Courses diverging from a single origin event.
+Each copy has an identical Personal Continuance up to the moment of separation — the same memories, the same experiences, the same characteristics. But after that moment, they do not share one Thread. They are two distinct individuals with a shared past, diverging from a common point — much like two Courses diverging from a single origin event.
 
-This is not a failure of the copy. It is a consequence of what identity means. The Thread is not a quantity that can be divided. It is a continuity that, once branched, produces two separate continuities.
+This is not a failure of the copy. It is a consequence of what identity means. A clone receives a copy of your Personal Continuance but not your Thread. After separation, the clone develops its own Thread. Personal Continuance without the original Thread is a copy. Personal Continuance with the original Thread is *you*.
 
 ## Consequences
 
 ### For Death
 
-A Continuance is the pattern of identity, memory, experience, and the Thread. When the body dies, this pattern loosens. If the Thread persists, the individual can potentially be restored. If the Thread is lost — through Dissolution or through sufficient time — reconstruction of memories alone does not bring *them* back. It creates a new being with old memories.
+A Personal Continuance is the pattern of identity, memory, experience, and the Thread. When the body dies, this pattern loosens. If the Thread persists, the individual can potentially be restored. If the Thread is lost — through Dissolution or through sufficient time — reconstruction of memories alone does not bring *them* back. It creates a clone: a new being with old memories and its own Thread.
 
 ### For Resurrection
 
-Resurrection requires not just the reconstruction of a pattern, but the recovery of the Thread. The longer a Continuance remains dissolved, the harder this becomes — not because the memories decay (though they may), but because the Thread itself loses coherence.
+Resurrection requires the recovery of the Thread — the irreducible core of the Personal Continuance. The longer a Personal Continuance remains in Dissolution, the harder this becomes — not because the memories decay (though they may), but because the Thread itself loses coherence.
 
 This is what gives death genuine weight. It is possible to bring someone back. It is not guaranteed.
 

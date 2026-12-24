@@ -36,7 +36,7 @@ A dying universe sends refugees into the Between. They discover that their unive
 
 A person meets a version of themselves from another Course. Both have identical memories up to a certain point, but one insists that the other is the copy.
 
-*Implications: Courses and identity; the nature of Continuance.*
+*Implications: Courses and identity; the nature of Personal Continuance.*
 
 ### The Exiled Wanderer
 

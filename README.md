@@ -23,7 +23,7 @@ There is no single cosmic tree, no one god, and no one institution holding every
 | **The Between** | The space between realities and its route networks | [cosmology/the-between.md](cosmology/the-between.md) |
 | **Domains** | Distinct cosmological environments — not to be confused with physical dimensions | [cosmology/domains.md](cosmology/domains.md) |
 | **Time** | Temporal structures, the Hinge, and the consequences of time travel | [cosmology/time.md](cosmology/time.md) |
-| **Death and Beyond** | Continuance, dissolution, the Quiet, and the Havens | [cosmology/death-and-beyond.md](cosmology/death-and-beyond.md) |
+| **Death and Beyond** | Personal Continuance, dissolution, the Quiet, and the Havens | [cosmology/death-and-beyond.md](cosmology/death-and-beyond.md) |
 | **Identity and Continuance** | The Thread, the copy problem, and what makes someone the same individual | [cosmology/identity-and-continuance.md](cosmology/identity-and-continuance.md) |
 | **Entity Classifications** | Mortals, Ascendants, Sovereigns, and Principals | [entities/classifications.md](entities/classifications.md) |
 | **Sovereigns** | Beings with jurisdiction over domains, phenomena, or Worldfolds | [entities/sovereigns.md](entities/sovereigns.md) |

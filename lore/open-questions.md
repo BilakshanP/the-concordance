@@ -58,10 +58,12 @@ These questions preserve room for discovery. They are not gaps or errors — the
 
 ## Death and Beyond
 
-- Is Dissolution truly irreversible?
-- Can a Continuance choose its own destination?
+- Is Dissolution truly irreversible once the Thread is fully dissipated?
+- Can a Personal Continuance choose its own destination?
 - Are there Havens that no living being has ever discovered?
-- What happens to the Continuance of a being that existed outside of time?
+- What happens to the Personal Continuance of a being that existed outside of time?
+- Can a being in the Quiet be pulled into Dissolution against its will?
+- Is there a point during Dissolution where the Thread is gone but the memories still exist — and if so, what is that entity?
 
 ## Entities
 
