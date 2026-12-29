@@ -38,6 +38,12 @@ A Domain's relationship with a Worldfold determines what happens to it when that
 
 There is no automatic rule that destroying a Worldfold destroys every Domain associated with it.
 
+## Havens as Domains
+
+Havens — distinct afterlife Domains — are among the most narratively significant Domains in the Concordance. A Haven might be an Attached Domain (tied to one Worldfold's religious tradition), a Shared Domain (accessible to eligible souls from many Worldfolds), or even a Detached Domain (an ancient afterlife with no current connection to any living Worldfold).
+
+Which classification a Haven holds is not universal — it depends on the specific Haven. See [Death and Beyond](death-and-beyond.md) for details on how Personal Continuances reach them.
+
 ## Established Principles
 
 - Domains are not automatically universes. [*(Rule 3)*](../PRINCIPLES.md#3-domains-are-not-automatically-universes)
@@ -53,4 +59,4 @@ There is no automatic rule that destroying a Worldfold destroys every Domain ass
 
 ---
 
-*See also: [Worldfolds](worldfolds.md) · [The Between](the-between.md) · [Glossary](../GLOSSARY.md)*
+*See also: [Worldfolds](worldfolds.md) · [The Between](the-between.md) · [The Accord](the-accord.md) · [Glossary](../GLOSSARY.md)*

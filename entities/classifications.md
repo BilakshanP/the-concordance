@@ -53,7 +53,7 @@ This is a critical distinction.
 | Concept | Definition |
 |---------|------------|
 | **Power** | What you can do. |
-| **Jurisdiction** | Where, over what, and under which conditions you are entitled or able to do it. |
+| **Jurisdiction** | Where, over what, and under which conditions you are entitled or recognised to do it. |
 
 A god of storms could be more powerful than a king in almost every meaningful sense, yet have little authority over the oceans. A guardian of one Worldfold might be unable to enter another without permission or a suitable route.
 

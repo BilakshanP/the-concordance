@@ -64,7 +64,7 @@ Continuance is also the foundation of the Thread — the irreducible identity of
 - Time, in any form — linear, cyclical, branching, or something stranger.
 - Identity across change — the Thread.
 - History, memory, causality, consequence.
-- The survival of a Continuance after death — the loosening of the pattern rather than its instant annihilation.
+- The survival of a Personal Continuance after death — the loosening of the pattern rather than its instant annihilation.
 
 ### What Continuance prevents
 

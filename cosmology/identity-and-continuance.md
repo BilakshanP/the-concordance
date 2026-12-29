@@ -32,7 +32,7 @@ This is not a failure of the copy. It is a consequence of what identity means. A
 
 ### For Death
 
-A Personal Continuance is the pattern of identity, memory, experience, and the Thread. When the body dies, this pattern loosens. If the Thread persists, the individual can potentially be restored. If the Thread is lost — through Dissolution or through sufficient time — reconstruction of memories alone does not bring *them* back. It creates a clone: a new being with old memories and its own Thread.
+A Personal Continuance is the pattern of memory, experience, characteristics, and the Thread. When the body dies, this pattern loosens. If the Thread persists, the individual can potentially be restored. If the Thread is lost — through Dissolution or through sufficient time — reconstruction of memories alone does not bring *them* back. It creates a clone: a new being with old memories and its own Thread.
 
 ### For Resurrection
 
@@ -64,6 +64,7 @@ This is deliberately unanswered.
 - Does the Thread have properties that cannot be derived from the Continuance axiom alone?
 - Can the Thread be observed, measured, or detected?
 - Can a being exist without a Thread — as pure pattern with no irreducible identity?
+- Can the Dissolution of a Thread be accelerated by some mechanism? Can it be made instant?
 - What happens to the Thread of a being that enters Dissolution? Does it dissipate, or does it return to something deeper?
 - Can two Threads merge, or only branch?
 - Does the First Witness have a Thread?

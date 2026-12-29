@@ -51,6 +51,7 @@ These questions preserve room for discovery. They are not gaps or errors — the
 - Does the Thread have properties that cannot be derived from the Continuance axiom alone?
 - Can the Thread be observed, measured, or detected?
 - Can a being exist without a Thread — as pure pattern with no irreducible identity?
+- Can the Dissolution of a Thread be accelerated by some mechanism? Can it be made instant?
 - What happens to the Thread of a being that enters Dissolution? Does it dissipate, or does it return to something deeper?
 - Can two Threads merge, or only branch?
 - Does the First Witness have a Thread?
@@ -63,7 +64,8 @@ These questions preserve room for discovery. They are not gaps or errors — the
 - Are there Havens that no living being has ever discovered?
 - What happens to the Personal Continuance of a being that existed outside of time?
 - Can a being in the Quiet be pulled into Dissolution against its will?
-- Is there a point during Dissolution where the Thread is gone but the memories still exist — and if so, what is that entity?
+- What arrests the Dissolution process? How does a Personal Continuance stabilise in the Quiet or reach a Haven?
+- Is there a point during Dissolution where the Thread is gone but traces of experiential pattern remain?
 
 ## Entities
 

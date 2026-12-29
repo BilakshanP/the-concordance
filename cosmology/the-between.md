@@ -59,9 +59,9 @@ Being powerful does not mean being able to travel everywhere. Each network requi
 - Can new route networks form naturally, or are the five known types the only possibilities?
 - What happens to a being stranded in a turbulent region of the Between?
 - Are there native inhabitants of the Between itself?
-- Can someone transition from one route network to another while in the Between, or must they return to a Worldfold first?
+- Can someone transition from one route network to another while in the Between? The topology section establishes that this is not straightforward — "a being traversing a Rootway cannot simply step sideways into a Dreamway" — but whether specific transitions exist under certain conditions is unresolved.
 - Does the Between have a topology that can be mapped, or does its structure change?
 
 ---
 
-*See also: [Worldfolds](worldfolds.md) · [Domains](domains.md) · [The Worldroot](../structures/worldroot.md)*
+*See also: [Worldfolds](worldfolds.md) · [Domains](domains.md) · [The Worldroot](../structures/worldroot.md) · [The Quiet Sea](../structures/quiet-sea.md)*

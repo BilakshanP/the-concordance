@@ -2,7 +2,7 @@
 
 *Death is a transition, not a switch.*
 
-Every living being has a Personal Continuance: the pattern of identity, memory, experience, and the Thread that makes them that particular individual.
+Every living being has a Personal Continuance: the pattern of identity, memory, experience, characteristics, and the Thread that makes them that particular individual.
 
 When the body dies, this pattern begins to loosen. The Thread — the irreducible core — may persist even as memory and experience start to dissipate.
 
@@ -65,7 +65,8 @@ This gives death genuine weight without making it an absolute, arbitrary rule. I
 - Are there Havens that no living being has ever discovered?
 - What happens to the Personal Continuance of a being that existed outside of time?
 - Can a being in the Quiet be pulled into Dissolution against its will?
-- Is there a point during Dissolution where the Thread is gone but the memories still exist — and if so, what is that entity?
+- What arrests the loosening process? How does a Personal Continuance stop dissolving and reach the Quiet or a Haven instead?
+- Is there a point during Dissolution where the Thread is gone but traces of experiential pattern remain — and if so, what is that residue?
 
 ---
 

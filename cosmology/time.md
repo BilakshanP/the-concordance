@@ -24,7 +24,7 @@ The Hinge is a region of the Between where temporal relationships become unusual
 
 It is not the literal end of time. It is not where every universe physically converges. It is a place where the boundaries between histories become thin enough to cross.
 
-There are other temporal anomalies too. Some Worldfolds have their own local Hinges. Others have no such structure at all.
+There are other temporal anomalies too. Some Worldfolds have their own local Hinges — places where the temporal boundaries within that particular reality are thin. These are not connected to the greater Hinge of the Between, though they may share similar properties. Others have no such structure at all.
 
 *See [The Hinge](../structures/the-hinge.md) for details on its inhabitants and properties.*
 
@@ -49,4 +49,4 @@ This gives time travel genuine stakes: you might save someone, but you may not b
 
 ---
 
-*See also: [Worldfolds](worldfolds.md) · [The Hinge](../structures/the-hinge.md)*
+*See also: [Worldfolds](worldfolds.md) · [The Hinge](../structures/the-hinge.md) · [The Accord](the-accord.md)*

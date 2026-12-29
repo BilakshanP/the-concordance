@@ -19,6 +19,10 @@ The Quiet Sea's inhabitants are diverse:
 - **Predators** — beings that consume, trap, or exploit Personal Continuances.
 - **Drifters** — Personal Continuances that have not yet reached a destination and may never do so.
 
+## The Quiet
+
+Within the Quiet Sea lies the Quiet — a neutral region where surviving Personal Continuances can exist without belonging to a particular afterlife or deity. Drifters in the Quiet Sea may be Personal Continuances that have not yet reached the Quiet or a Haven, and may never do so.
+
 ## Relationship to Havens
 
 Havens are distinct afterlife domains. The Quiet Sea connects to many of them, but a Haven is not part of the Quiet Sea. It is a destination reached through it.

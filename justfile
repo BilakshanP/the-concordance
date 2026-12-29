@@ -138,7 +138,7 @@ _sync-docs:
 check-links:
     #!/usr/bin/env bash
     errors=0
-    for file in $(find . -name '*.md' -not -path './.git/*' -not -name '.temp-*'); do
+    for file in $(find . -name '*.md' -not -path './.git/*' -not -name '.temp-*' -not -path './.temp-*'); do
         dir="$(dirname "$file")"
         for link in $(grep -oE '\]\([^)]+\)' "$file" 2>/dev/null \
                         | sed 's/^\](//' | sed 's/)$//' | sed 's/^(//' \

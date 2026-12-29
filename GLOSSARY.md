@@ -80,7 +80,7 @@ A Domain can have its own dimensions without being a separate universe.
 |------|------------|
 | [**The Between**](cosmology/the-between.md) | The region or condition through which boundaries between realities can sometimes be crossed. Not a universe, not necessarily continuous — a heterogeneous structure with regions that may be mutually inaccessible. |
 | **Topology of the Between** | The Between is not one continuous ocean. Its regions may be mutually inaccessible without specific transitions. It has native geography that does not follow the spatial rules of any particular Worldfold. See [The Between — Topology](cosmology/the-between.md#topology). |
-| [**Rootways**](cosmology/the-between.md#route-networks) | Connect particular Worldfolds and their associated Domains. Part of the Worldroot. |
+| [**Rootways**](cosmology/the-between.md#route-networks) | Connect particular Worldfolds and their associated Domains. Form the Worldroot. |
 | **Starways** | Natural corridors formed by unusual cosmic alignments. |
 | **Dreamways** | Routes navigable through consciousness, memory, or symbolic relationships. |
 | **Arches** | Artificial portals constructed using technology or magic. |
@@ -90,7 +90,7 @@ A Domain can have its own dimensions without being a separate universe.
 
 | Term | Definition |
 |------|------------|
-| [**Continuance**](cosmology/identity-and-continuance.md) *(personal)* | The pattern made of identity, memory, experience, and the Thread — whatever underlying element makes a being that particular individual. Loosens when the body dies. Made possible by the Continuance axiom. |
+| [**Personal Continuance**](cosmology/identity-and-continuance.md) | The pattern of memory, experience, characteristics, and the Thread — whatever underlying element makes a being that particular individual. Loosens when the body dies. Made possible by the Continuance axiom. |
 | [**The Thread**](cosmology/identity-and-continuance.md#the-thread) | The irreducible continuity of an individual identity through change. Not necessarily a soul in the religious sense. Cannot be divided, only branched. Copies can share memories and characteristics, but they do not share one Thread after separation. |
 | [**The Copy Problem**](cosmology/identity-and-continuance.md#the-copy-problem) | A perfect copy shares history with the original up to the moment of separation. After that, they are two distinct individuals with separate Threads. The question "which one is the original?" is a category error. |
 | [**Dissolution**](cosmology/death-and-beyond.md#dissolution) | The gradual loss of coherence of an individual pattern, returning to the deeper fabric of existence. The person is no longer distinct. |
@@ -101,7 +101,7 @@ A Domain can have its own dimensions without being a separate universe.
 
 | Term | Definition |
 |------|------------|
-| [**The Hinge**](structures/the-hinge.md) | A region of the Between where temporal relationships become unusually accessible. Histories can be observed and sometimes entered from here. Also a Great Structure. Inhabited by exiled temporal custodians, reality refugees, and beings with no native concept of time. |
+| [**The Hinge**](structures/the-hinge.md) | See Great Structures below. |
 
 ## Entities
 
@@ -113,16 +113,16 @@ Entity classifications are orthogonal axes, not mutually exclusive levels. A bei
 | [**Ascendant**](entities/classifications.md#nature-mortal-and-ascendant) | A being that has transcended ordinary biological and physical limitations. May be immortal, manipulate Domains, or create pocket realities. Describes a being's *nature*. |
 | [**Sovereign**](entities/sovereigns.md) | A being with a recognised or self-established jurisdiction over something: a Domain, a species, a natural phenomenon, an afterlife, or an entire Worldfold. Describes a being's *authority*. |
 | [**Principal**](entities/principals.md) | A rare entity that embodies or is deeply linked to fundamental principles of existence — such as entropy, memory, causality, identity, or transformation. Describes a being's *relationship with existence itself*. |
-| [**The First Witness**](cosmology/the-whole.md#the-question-of-a-creator) | The hypothetical creator. May have initiated the first distinction and given existence its initial coherence. If it exists, it is not outside the Whole. |
+| [**The First Witness**](cosmology/the-whole.md#the-question-of-a-creator) | The hypothetical being that may have initiated the first distinction. Whether it is a creator or a philosophical construct is deliberately unanswered. If it exists, it is not outside the Whole. |
 | [**The Unmoored**](entities/classifications.md#the-unmoored) | A condition, not a classification. Beings and structures that have lost their connection to their original Worldfold. Some are refugees, some predators, some ancient enough to have forgotten where they came from. |
 | **Power** | What an entity can do. |
-| **Jurisdiction** | Where, over what, and under which conditions an entity is entitled or able to act. Distinct from Power. |
+| **Jurisdiction** | Where, over what, and under which conditions an entity is entitled or recognised to act. Distinct from Power. |
 
 ## Great Structures
 
 | Term | Definition |
 |------|------------|
-| [**The Worldroot**](structures/worldroot.md) | A massive network of Rootways connecting many Worldfolds. Resembles a tree because its routes branch and reconnect. Its origins are unknown. |
+| [**The Worldroot**](structures/worldroot.md) | A massive network of Rootways connecting many Worldfolds and their associated Domains. Resembles a tree because its routes branch and reconnect. Its origins are unknown. |
 | [**The Archive of Echoes**](structures/archive-of-echoes.md) | A structure in the Between containing records of events from across countless Courses. Records may be incomplete, contradictory, or deliberately altered. |
 | [**The Quiet Sea**](structures/quiet-sea.md) | A vast region associated with the transition of Personal Continuances after death. Contains the Quiet and routes to many Havens. Inhabited by beings that guide, capture, protect, or exploit the dead. Its classification — whether it is a region of the Between, a Domain, or something else — is unresolved. |
-| [**The Hinge**](structures/the-hinge.md) | A temporal crossroads where some Courses can be observed and accessed. See Temporal Structures above. |
+| [**The Hinge**](structures/the-hinge.md) | A temporal crossroads where Courses can be observed and accessed. Also a Great Structure. Inhabited by exiled temporal custodians, reality refugees, and beings with no native concept of time. |

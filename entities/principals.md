@@ -11,7 +11,7 @@ Principals are not simply very powerful beings. Their nature is different from S
 - A Sovereign *rules over* something.
 - A Principal *is linked to* something at the level of existence itself.
 
-A Principal of Time might be able to manipulate temporal relationships across multiple Worldfolds, but that does not automatically make it capable of creating life. A Principal of Memory might be able to access the Archive of Echoes in ways no other being can, but might have no authority over death.
+A Principal of Time might be able to manipulate temporal relationships across multiple Worldfolds, but that does not automatically make it capable of creating life. A Principal of Memory might be able to access the Archive of Echoes in ways no other being can, but might have no authority over death. Conversely, a Principal might manifest within a single Worldfold only — deeply linked to a fundamental principle but narrow in reach.
 
 ## Relationship to the Axioms
 
@@ -25,7 +25,7 @@ No one knows for certain.
 
 ## Limitations
 
-A Principal's connection to a fundamental principle does not make it omnipotent, omniscient, or invulnerable. It makes the entity deeply competent in one domain of reality while leaving it potentially ordinary — or even helpless — in others.
+A Principal's connection to a fundamental principle does not make it omnipotent, omniscient, or invulnerable. It makes the entity deeply competent in one area of reality while leaving it potentially ordinary — or even helpless — in others.
 
 ## Open Questions
 

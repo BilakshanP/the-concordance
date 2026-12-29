@@ -24,7 +24,7 @@ Every powerful entity has limitations, even if those limitations are poorly unde
 
 ## 6. Destruction has a defined scope
 
-Destroying a Worldfold does not automatically erase every connected Domain, Haven, or detached structure. A Domain's relationship with a Worldfold determines what happens to it when that Worldfold is destroyed.
+Destroying a Worldfold does not automatically erase every connected Domain (including Havens) or Detached structure. A Domain's relationship with a Worldfold determines what happens to it when that Worldfold is destroyed.
 
 ## 7. Travel requires a mechanism
 

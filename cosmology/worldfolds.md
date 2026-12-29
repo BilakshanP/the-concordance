@@ -44,4 +44,4 @@ This means a Cluster is not necessarily a sealed multiverse. It is a pattern of 
 
 ---
 
-*See also: [The Accord](the-accord.md) · [The Between](the-between.md) · [Domains](domains.md) · [Time](time.md)*
+*See also: [The Accord](the-accord.md) · [The Between](the-between.md) · [Domains](domains.md) · [Time](time.md) · [The Archive of Echoes](../structures/archive-of-echoes.md) · [The Hinge](../structures/the-hinge.md)*

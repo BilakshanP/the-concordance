@@ -2,7 +2,7 @@
 
 *The coherence that emerges from the axioms.*
 
-The [The Three Axioms](axioms.md) — Presence, Difference, and Continuance — give rise to the Accord.
+The [Three Axioms](axioms.md) — Presence, Difference, and Continuance — give rise to the Accord.
 
 The Accord is the coherence that emerges from their interaction. It is not one universal physics textbook. Different realities can have different physical laws, but their laws must still be internally consistent.
 

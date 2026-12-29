@@ -2,7 +2,7 @@
 
 *The great network.*
 
-The Worldroot is a massive network of Rootways connecting many Worldfolds. It resembles a tree because its routes branch and reconnect, not because every reality literally grows from it.
+The Worldroot is a massive network of Rootways connecting many Worldfolds and their associated Domains. It resembles a tree because its routes branch and reconnect, not because every reality literally grows from it.
 
 ## Properties
 

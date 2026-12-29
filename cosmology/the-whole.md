@@ -18,7 +18,7 @@ Three fundamental conditions make existence possible:
 | **Difference** | Things must be capable of being distinct from one another. |
 | **Continuance** | Things must have some form of persistence or relationship across change. |
 
-These are not gods, physical forces, or conscious beings. They are the axioms of coherence. Even a universe with completely unfamiliar physics must obey some equivalent of them.
+These are not gods, physical forces, or conscious beings. They are the irreducible conditions of existence. Even a universe with completely unfamiliar physics must obey some equivalent of them.
 
 The three axioms are logically prior to the Accord. They are not governed by it — they are what gives rise to it. The Accord is the coherence that emerges from their interaction.
 
