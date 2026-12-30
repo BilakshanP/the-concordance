@@ -24,17 +24,17 @@ Dissolution is not instant. It is a process, and its speed may vary. A strong Th
 
 ### The Quiet
 
-A neutral region where surviving Personal Continuances can exist without belonging to a particular afterlife or deity. It is not necessarily peaceful, but it is free from the demands of mortal life.
+The central region of the Quiet Sea — a neutral space where surviving Personal Continuances can exist without belonging to a particular afterlife or deity. It is not necessarily peaceful, but it is free from the demands of mortal life. Think of it as the continent at the centre of the sea.
 
 A being in the Quiet retains its Thread and at least some of its memory and experience. It has not dissolved, but it has not moved on to a Haven either.
 
 ### Havens
 
-Distinct afterlife Domains. Some are associated with gods, religions, civilisations, or species. Others are ancient Domains that predate known religions.
+Distinct afterlife Domains, like islands around the Quiet. Some are associated with gods, religions, civilisations, or species. Others are ancient Domains that predate known religions.
 
-A Haven might have specific entry conditions. It need not be replicated once for every Worldfold, nor does it need to be shared by every Worldfold. It might be a Shared Domain, accessible to eligible Personal Continuances (souls) from several Worldfolds.
+A Haven might have specific entry conditions. It need not be replicated once for every Worldfold, nor does it need to be shared by every Worldfold. It might be a Shared Domain, accessible to eligible Personal Continuances from several Worldfolds.
 
-A being that enters a Haven retains its Personal Continuance — its Thread, its memories, its identity. What changes is the context: it now exists within a Domain rather than a Worldfold.
+Most Havens have some connection to the Quiet Sea, but not all require passage through it. Some may be reached through direct routes, specific rituals, or the intervention of a Sovereign.
 
 ## The Quiet Sea
 
