@@ -1,8 +1,19 @@
 name: Deploy Docs
 
 on:
+  # Run after diagram rendering completes (ensures fresh SVGs)
+  workflow_run:
+    workflows: ["Render Mermaid Diagrams"]
+    types: [completed]
+    branches: [main]
+
+  # Also run on pushes that don't trigger diagram rendering
   push:
     branches: [main]
+    paths-ignore:
+      - 'diagrams/**/*.mmd'
+      - '.github/workflows/render-diagrams.yml'
+
   workflow_dispatch:
 
 permissions:
@@ -12,14 +23,21 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    # Skip if triggered by a failed diagram render
+    if: >-
+      github.event_name != 'workflow_run' ||
+      github.event.workflow_run.conclusion == 'success'
     steps:
       - name: Checkout
         uses: actions/checkout@v7
+        with:
+          # Use latest commit (diagram render may have pushed new SVGs)
+          ref: main
 
       - name: Setup Python
         uses: actions/setup-python@v5
@@ -33,7 +51,7 @@ jobs:
         env:
           NO_MKDOCS_2_WARNING: 1
         run: |
-          mkdir -p docs/cosmology docs/entities docs/structures docs/diagrams/rendered docs/lore
+          mkdir -p docs/cosmology docs/entities docs/structures docs/diagrams/rendered docs/lore docs/narratives
           for f in README.md GLOSSARY.md PRINCIPLES.md CONTRIBUTING.md; do
             [ -f "$f" ] && cp "$f" "docs/$f"
           done
@@ -43,6 +61,7 @@ jobs:
           cp diagrams/README.md docs/diagrams/
           cp diagrams/rendered/*.svg docs/diagrams/rendered/
           cp lore/*.md docs/lore/
+          [ -d narratives ] && cp narratives/*.md docs/narratives/
           mkdocs build
 
       - name: Upload artifact

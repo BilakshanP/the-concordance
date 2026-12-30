@@ -120,7 +120,7 @@ docs-dev:
 [private]
 _sync-docs:
     #!/usr/bin/env bash
-    mkdir -p docs/cosmology docs/entities docs/structures docs/diagrams/rendered docs/lore
+    mkdir -p docs/cosmology docs/entities docs/structures docs/diagrams/rendered docs/lore docs/narratives
     for f in README.md GLOSSARY.md PRINCIPLES.md CONTRIBUTING.md; do
         [ -f "$f" ] && cp "$f" "docs/$f"
     done
@@ -130,6 +130,7 @@ _sync-docs:
     cp diagrams/README.md docs/diagrams/
     cp diagrams/rendered/*.svg docs/diagrams/rendered/
     cp lore/*.md docs/lore/
+    [ -d narratives ] && cp narratives/*.md docs/narratives/
 
 # ─── Utilities ───────────────────────────────────────────────────────────────
 
