@@ -130,7 +130,7 @@ _sync-docs:
     cp diagrams/README.md docs/diagrams/
     cp diagrams/rendered/*.svg docs/diagrams/rendered/
     cp lore/*.md docs/lore/
-    [ -d narratives ] && cp -r narratives/ docs/narratives/
+    [ -d narratives ] && cp -r narratives/* docs/narratives/
 
 # ─── Utilities ───────────────────────────────────────────────────────────────
 
