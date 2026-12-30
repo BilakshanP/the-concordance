@@ -56,6 +56,7 @@ nav:
   - Lore:
     - Open Questions: lore/open-questions.md
     - Known Anomalies: lore/known-anomalies.md
+  - Narratives: narratives/README.md
   - Contributing: CONTRIBUTING.md
 
 markdown_extensions:

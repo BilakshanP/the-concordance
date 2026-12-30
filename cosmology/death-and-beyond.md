@@ -2,7 +2,7 @@
 
 *Death is a transition, not a switch.*
 
-Every living being has a Personal Continuance: the pattern of identity, memory, experience, characteristics, and the Thread that makes them that particular individual.
+Every living being has a Personal Continuance: the pattern of memory, experience, characteristics, and the Thread that makes them that particular individual.
 
 When the body dies, this pattern begins to loosen. The Thread — the irreducible core — may persist even as memory and experience start to dissipate.
 
@@ -46,7 +46,9 @@ The Quiet Sea is the vast region associated with the transition of Personal Cont
 
 Resurrection is possible, but difficult. It requires the recovery of the Thread — the irreducible core of the individual's Personal Continuance.
 
-Reconstructing memories alone does not bring *them* back. It creates a new being with old memories — a clone, not the original. The clone would have its own Thread, not theirs.
+Reconstructing memories alone does not bring *them* back. It creates a new being with old memories — a clone, not the original. The clone would have its own Thread, not theirs. No known means can restore a fully dissipated Thread.
+
+However, the non-Thread elements of a dissolved Personal Continuance (memories, experiential patterns) can potentially be copied, preserved, or analysed even after the Thread is gone. The memories of the dead are not necessarily lost — only the irreducible individual who carried them.
 
 The longer a Personal Continuance remains in Dissolution, the harder resurrection becomes. This is not primarily because memories decay (though they may), but because the Thread itself loses coherence. Once the Thread is fully dissipated, the original individual cannot be restored by any known means.
 
@@ -66,7 +68,27 @@ This gives death genuine weight without making it an absolute, arbitrary rule. I
 - What happens to the Personal Continuance of a being that existed outside of time?
 - Can a being in the Quiet be pulled into Dissolution against its will?
 - What arrests the loosening process? How does a Personal Continuance stop dissolving and reach the Quiet or a Haven instead?
-- Is there a point during Dissolution where the Thread is gone but traces of experiential pattern remain — and if so, what is that residue?
+- Can external forces alter the standard Dissolution order (memories -> experiential patterns -> Thread)?
+- After the Thread has dissipated, do any residual traces of the patterns persist? If so, what are they?
+- What determines the rate at which Dissolution progresses?
+
+## Immortality and Ascendant Death
+
+The standard death process assumes mortality — a being whose body fails and whose Personal Continuance begins to loosen. But Ascendants may be immortal. What does immortality mean within this framework?
+
+Several questions arise that the Concordance does not yet fully answer:
+
+**Does the Thread have a lifespan?** If the Thread is an expression of the Continuance axiom, it persists — but does it persist *indefinitely*? An immortal Ascendant may regenerate its body, repair its memories, and maintain its experiential patterns. But is it also maintaining its Thread, or does the Thread slowly change character over aeons?
+
+**Is an immortal being the same person throughout?** If an Ascendant lives for a million years, its memories accumulate, its experiential patterns evolve, but the Thread — in theory — persists. Is a being with the same Thread but entirely different memories and experiences still the same individual? The Thread says yes. Intuition may say otherwise.
+
+**What happens when an Ascendant dies?** Does its death follow the standard loosening -> Dissolution/Quiet/Haven process? Or does transcendence alter the relationship with Dissolution? An Ascendant that has transcended physical limitations may not have a "body" that fails in the conventional sense.
+
+**Is immortality regeneration or preservation?** Does an immortal being keep the same Thread by actively repairing it, or by preventing decay in the first place? If the former, is the repaired Thread still the same Thread — or is the being unknowingly swapping its Thread over time, keeping its memories and experiential patterns intact while the irreducible core shifts?
+
+**What happens when a Sovereign of a Haven dies?** Does the Haven collapse? Does it persist independently? Does a new Sovereign inherit both the jurisdiction and the Haven, or are they separate?
+
+These questions connect immortality to the Thread, to Dissolution, and to the deeper question of what it means to persist as an individual across vast spans of time.
 
 ---
 

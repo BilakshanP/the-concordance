@@ -37,6 +37,7 @@ There is no single cosmic tree, no one god, and no one institution holding every
 | **Principles** | The ten inviolable rules | [PRINCIPLES.md](PRINCIPLES.md) |
 | **Open Questions** | Things deliberately left unanswered | [lore/open-questions.md](lore/open-questions.md) |
 | **Known Anomalies** | Documented irregularities and exceptions | [lore/known-anomalies.md](lore/known-anomalies.md) |
+| **Narratives** | Story seeds and explorations built on open questions | [narratives/README.md](narratives/README.md) |
 | **Contributing** | How to work on this repository | [CONTRIBUTING.md](CONTRIBUTING.md) |
 
 ## Content Categories

@@ -55,7 +55,11 @@ These questions preserve room for discovery. They are not gaps or errors — the
 - What happens to the Thread of a being that enters Dissolution? Does it dissipate, or does it return to something deeper?
 - Can two Threads merge, or only branch?
 - Does the First Witness have a Thread?
-- When a Course diverges, does the divergence create two Threads from one prior Thread, or does the alternate individual already have an independent Thread that shares the same history? This distinction matters for resurrection and time travel.
+- When a Course diverges, does the divergence create two Threads from one prior Thread, or does the alternate individual already have an independent Thread that shares the same history?
+- Does the Thread carry something inherent — would a being with a replaced Thread act differently, even with identical memories?
+- Is Thread replacement related to reincarnation? Is a reincarnated being the same individual, a branch, or a new being with an old Thread?
+- Can a Thread be artificially copied or cloned, producing a true fork rather than a new Thread?
+- What happens if you resurrect a being whose Thread was partially dissolved? What about partial memory loss?
 
 ## Death and Beyond
 
@@ -65,7 +69,18 @@ These questions preserve room for discovery. They are not gaps or errors — the
 - What happens to the Personal Continuance of a being that existed outside of time?
 - Can a being in the Quiet be pulled into Dissolution against its will?
 - What arrests the Dissolution process? How does a Personal Continuance stabilise in the Quiet or reach a Haven?
-- Is there a point during Dissolution where the Thread is gone but traces of experiential pattern remain?
+- Can external forces alter the standard Dissolution order (memories -> experiential patterns -> Thread)?
+- After the Thread has dissipated, do any residual traces of the patterns persist? If so, what are they?
+- What determines the rate at which Dissolution progresses?
+
+## Immortality
+
+- Does the Thread have a lifespan?
+- Is an immortal being the same person throughout — same Thread, entirely different memories and experiences?
+- Is immortality regeneration (actively repairing the Thread) or preservation (preventing decay)?
+- Could an immortal being unknowingly swap its Thread over time while keeping memories intact?
+- What happens when an Ascendant dies? Does its death follow the standard Dissolution process?
+- What happens when a Sovereign of a Haven dies? Does the Haven collapse?
 
 ## Entities
 
