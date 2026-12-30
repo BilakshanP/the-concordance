@@ -10,7 +10,7 @@ The following are situations that the cosmology is designed to produce. Each rep
 
 ### The Shared Dead
 
-A civilisation discovers that its universe is connected to a shared afterlife, and that its dead have been interacting with the dead of other universes for millennia.
+A civilisation discovers that its Worldfold is connected to a shared afterlife, and that its dead have been interacting with the dead of other Worldfolds for millennia.
 
 *Implications: Havens as Shared Domains; the Quiet Sea as a crossroads of cultures.*
 
@@ -28,7 +28,7 @@ An artificial intelligence finds a way to access the Archive of Echoes and disco
 
 ### The Collector of Refugees
 
-A dying universe sends refugees into the Between. They discover that their universe is not the first to collapse, and that someone has been collecting survivors.
+A dying Worldfold sends refugees into the Between. They discover that their Worldfold is not the first to collapse, and that someone has been collecting survivors.
 
 *Implications: The Unmoored; the Between as a refuge; entities with unknown motives.*
 

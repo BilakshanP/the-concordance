@@ -35,11 +35,11 @@ There is no single universal highway. There are multiple independent networks:
 
 | Network | Function |
 |---------|----------|
-| **Rootways** | Connect particular Worldfolds and their associated domains. Form the Worldroot. |
+| **Rootways** | Connect particular Worldfolds and their associated Domains. Form the Worldroot. |
 | **Starways** | Natural corridors formed by unusual cosmic alignments. |
 | **Dreamways** | Routes navigable through consciousness, memory, or symbolic relationships. |
 | **Arches** | Artificial portals constructed using technology or magic. |
-| **Deepways** | Rare passages through detached or otherwise unreachable domains. |
+| **Deepways** | Rare passages through Detached or otherwise unreachable Domains. |
 
 A civilisation might know the Rootways intimately and have no understanding of the Dreamways. A god might be able to travel through the Dreamways but be completely incapable of opening an Arch.
 

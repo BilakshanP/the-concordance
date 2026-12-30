@@ -16,7 +16,7 @@ A Domain is a distinct cosmological environment — not a universe. Domains have
 
 ## 4. Access is not ownership
 
-Being able to enter a domain does not grant control over it. Passage and authority are separate things.
+Being able to enter a Domain does not grant control over it. Passage and authority are separate things.
 
 ## 5. Power is not omnipotence
 
@@ -36,7 +36,7 @@ Time travel may create consequences rather than simply overwrite history. Changi
 
 ## 9. Knowledge is incomplete
 
-No entity, civilisation, or institution has a perfect map of the Whole. There can always be another Worldfold, another domain, another kind of life, another relationship between things that nobody has discovered.
+No entity, civilisation, or institution has a perfect map of the Whole. There can always be another Worldfold, another Domain, another kind of life, another relationship between things that nobody has discovered.
 
 ## 10. The system is older than its inhabitants
 

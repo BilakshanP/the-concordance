@@ -22,7 +22,7 @@ Within a Worldfold, Courses represent distinct histories.
 
 The Hinge is a region of the Between where temporal relationships become unusually accessible. It is possible to observe, navigate, and sometimes enter different Courses from there.
 
-It is not the literal end of time. It is not where every universe physically converges. It is a place where the boundaries between histories become thin enough to cross.
+It is not the literal end of time. It is not where every Worldfold physically converges. It is a place where the boundaries between Courses become thin enough to cross.
 
 There are other temporal anomalies too. Some Worldfolds have their own local Hinges — places where the temporal boundaries within that particular reality are thin. These are not connected to the greater Hinge of the Between, though they may share similar properties. Others have no such structure at all.
 
@@ -44,7 +44,7 @@ This gives time travel genuine stakes: you might save someone, but you may not b
 
 - Is there a deepest or most fundamental temporal structure underlying all Worldfolds?
 - Can a Worldfold exist entirely outside of time?
-- What happens when two Worldfolds with incompatible temporal structures share a domain?
+- What happens when two Worldfolds with incompatible temporal structures share a Domain?
 - Can a Course be truly destroyed, or does it always persist somewhere?
 
 ---

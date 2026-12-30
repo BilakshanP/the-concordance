@@ -16,7 +16,7 @@ The classifications are not mutually exclusive levels. They are independent axes
 | **Authority** | Does the being hold jurisdiction over something? | Sovereign |
 | **Principle** | Is the being linked to a fundamental aspect of existence? | Principal |
 
-A being can hold more than one classification. An Ascendant Sovereign rules a domain and has transcended mortal limits. A Mortal Sovereign holds jurisdiction without having transcended ordinary existence — a king, a guardian, a chosen custodian. A being could even be a Mortal Principal, deeply linked to a fundamental principle while still bound to a physical life.
+A being can hold more than one classification. An Ascendant Sovereign rules a Domain and has transcended mortal limits. A Mortal Sovereign holds jurisdiction without having transcended ordinary existence — a king, a guardian, a chosen custodian. A being could even be a Mortal Principal, deeply linked to a fundamental principle while still bound to a physical life.
 
 This avoids the usual problem where every new cosmic character has to be stronger than the last one. Nature, authority, reach, and understanding are separate axes.
 
@@ -28,13 +28,13 @@ Beings whose existence is fundamentally tied to their native environment. They a
 
 ### Ascendants
 
-Beings that have transcended ordinary biological and physical limitations. They might be immortal, manipulate domains, or create pocket realities. An Ascendant is not necessarily wise, benevolent, or even aware of its own nature — only that it has exceeded the boundaries of mortal existence.
+Beings that have transcended ordinary biological and physical limitations. They might be immortal, manipulate Domains, or create pocket realities. An Ascendant is not necessarily wise, benevolent, or even aware of its own nature — only that it has exceeded the boundaries of mortal existence.
 
 ## Authority: Sovereigns
 
-Beings with a recognised or self-established jurisdiction over something: a domain, a species, a natural phenomenon, an afterlife, or even an entire Worldfold.
+Beings with a recognised or self-established jurisdiction over something: a Domain, a species, a natural phenomenon, an afterlife, or even an entire Worldfold.
 
-A Sovereign of Death might have near-absolute power over death within a particular domain, but that does not mean it controls death everywhere.
+A Sovereign of Death might have near-absolute power over death within a particular Domain, but that does not mean it controls death everywhere.
 
 *See [Sovereigns](sovereigns.md) for details.*
 

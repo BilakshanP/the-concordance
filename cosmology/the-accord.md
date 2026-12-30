@@ -25,12 +25,12 @@ The distinction between an actual contradiction and an apparent one is important
 
 The Accord permits enormous variety:
 
-- One universe might have familiar spacetime and conventional matter.
+- One Worldfold might have familiar spacetime and conventional matter.
 - Another might have seven spatial dimensions and no familiar concept of gravity.
 - Another might have magic as a fundamental interaction, as measurable as electromagnetism.
 - Another might have no linear time at all.
 
-All of these are valid. The Accord does not require every universe to use the same rules.
+All of these are valid. The Accord does not require every Worldfold to use the same rules.
 
 ## What the Accord Prevents
 

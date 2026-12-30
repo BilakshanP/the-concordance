@@ -35,11 +35,61 @@ The Whole
 
 > This is a conceptual relationship map, not a universal containment hierarchy. A Shared Domain connects multiple Worldfolds. A Worldfold can belong to multiple Clusters. The Between is heterogeneous, not one continuous space.
 
+## Pop-Culture Translation
+
+The Concordance uses its own vocabulary. This table maps each coined term to its nearest familiar equivalent.
+
+| Concordance Term | Common Equivalent |
+|---|---|
+| The Whole | The omniverse / totality of existence |
+| Worldfold | Universe / reality |
+| Course | Timeline / history |
+| Cluster | Multiverse |
+| Domain | Realm / dimension (in pop-culture sense) |
+| Attached Domain | Linked realm (e.g. the Mirror Dimension in MCU) |
+| Shared Domain | Realm spanning multiple universes |
+| Detached Domain | Isolated realm with no known connection |
+| The Between | The void / interstitial space between realities |
+| Rootways | Permanent inter-universal pathways |
+| Starways | Natural cosmic corridors |
+| Dreamways | Psychic / consciousness-based travel routes |
+| Arches | Artificial portals |
+| Deepways | Rare, poorly understood passages |
+| Personal Continuance | Soul / spirit (with memories and experience) |
+| The Thread | Core identity / essence (irreducible "you") |
+| Dissolution | Fading / passing on / true death |
+| The Quiet | Limbo / neutral afterlife |
+| Haven | Afterlife realm (Valhalla, Eden, etc.) |
+| The Quiet Sea | The river between life and death |
+| The Hinge | Temporal crossroads |
+| The Worldroot | The world tree (as a network, not a literal tree) |
+| The Archive of Echoes | Cosmic library / hall of records |
+| Mortal | Mortal (same meaning) |
+| Ascendant | Transcended being / demigod |
+| Sovereign | God / ruler with jurisdiction |
+| Principal | Cosmic embodiment / fundamental force personified |
+| The First Witness | God / the creator (if it exists) |
+| The Accord | Natural law / cosmic consistency |
+| Presence, Difference, Continuance | The three axioms (no direct pop-culture equivalent) |
+
+These are approximations, not exact translations. See the full definitions below for precise meanings.
+
+## Terminology Conventions
+
+When writing for The Concordance:
+
+- **Capitalise coined terms** when referring to Concordance concepts: Worldfold, Course, Cluster, Domain, Attached, Shared, Detached, Haven, the Quiet, the Between, the Accord, Personal Continuance, the Thread.
+- **Lowercase** when using the same word in its ordinary English sense: "one area of reality", "a domain of knowledge."
+- **"Domain"** for cosmological realms. **"Dimension"** only for physical/mathematical axes (spatial dimensions, temporal dimensions).
+- **"Domain travel"** for movement between realms. Never "dimensional travel."
+- **"Personal Continuance"** for the individual identity pattern. **"Continuance"** alone always means the axiom.
+- If in doubt, check this glossary. If a term isn't here, it isn't a Concordance term and doesn't need capitalisation.
+
 ## The Whole and the Axioms
 
 | Term | Definition |
 |------|------------|
-| [**The Whole**](cosmology/the-whole.md) | The totality of existence. Every universe, Domain, afterlife, timeline, law of nature, and thing that could meaningfully be said to exist. It has no exterior. |
+| [**The Whole**](cosmology/the-whole.md) | The totality of existence. Every Worldfold, Domain, afterlife, Course, law of nature, and thing that could meaningfully be said to exist. It has no exterior. |
 | [**Presence**](cosmology/axioms.md#presence) | The first axiom. Something must exist to be distinguished. Logically prior to the Accord. |
 | [**Difference**](cosmology/axioms.md#difference) | The second axiom. Things must be capable of being distinct from one another. Logically prior to the Accord. |
 | [**Continuance**](cosmology/axioms.md#continuance) *(axiom)* | The third axiom. Things must have some form of persistence or relationship across change. Logically prior to the Accord. |
@@ -62,7 +112,7 @@ The Whole
 |------|------------|
 | **Dimension** | A degree or axis of physical or mathematical structure — spatial dimensions, temporal dimensions, additional axes in exotic physics. Refers to the geometry and physics of a reality, not to a separate realm. |
 | [**Domain**](cosmology/domains.md) | A distinct cosmological environment or realm. Not a universe, but a self-contained place with its own properties, inhabitants, and rules. What other settings call "dimensions" (the Quantum Realm, the Dark Dimension, the Mirror Dimension) are Domains in the Concordance. |
-| **Domain travel** | Movement between Domains. Use "domain travel" when referring to realm-hopping. Reserve "dimensional" for actual physical or mathematical axes. |
+| **Domain travel** | Movement between Domains. Use "Domain travel" when referring to realm-hopping. Reserve "dimensional" for actual physical or mathematical axes. |
 
 A Domain can have its own dimensions without being a separate universe.
 

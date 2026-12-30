@@ -43,7 +43,7 @@ These questions preserve room for discovery. They are not gaps or errors — the
 
 - Is there a deepest or most fundamental temporal structure underlying all Worldfolds?
 - Can a Worldfold exist entirely outside of time?
-- What happens when two Worldfolds with incompatible temporal structures share a domain?
+- What happens when two Worldfolds with incompatible temporal structures share a Domain?
 - Can a Course be truly destroyed, or does it always persist somewhere?
 
 ## Identity and Continuance

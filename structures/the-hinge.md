@@ -7,8 +7,8 @@ The Hinge is a region of the Between where temporal relationships become unusual
 ## Properties
 
 - It is not the literal end of time.
-- It is not where every universe physically converges.
-- It is a place where the boundaries between histories become thin enough to cross.
+- It is not where every Worldfold physically converges.
+- It is a place where the boundaries between Courses become thin enough to cross.
 
 ## Inhabitants
 

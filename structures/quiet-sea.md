@@ -25,7 +25,7 @@ Within the Quiet Sea lies the Quiet — a neutral region where surviving Persona
 
 ## Relationship to Havens
 
-Havens are distinct afterlife domains. The Quiet Sea connects to many of them, but a Haven is not part of the Quiet Sea. It is a destination reached through it.
+Havens are distinct afterlife Domains. The Quiet Sea connects to many of them, but a Haven is not part of the Quiet Sea. It is a destination reached through it.
 
 Some Havens may be reachable without passing through the Quiet Sea at all — through direct routes, specific rituals, or the intervention of a Sovereign.
 

@@ -4,7 +4,7 @@
 
 The Concordance is a cosmological framework built around one central idea: **existence is not a building with floors — it is a system of relationships, boundaries, and possibilities.**
 
-There is no single cosmic tree, no one god, and no one institution holding everything together. The universe is resilient, interconnected, and occasionally mysterious.
+There is no single cosmic tree, no one god, and no one institution holding everything together. The Whole is resilient, interconnected, and occasionally mysterious.
 
 ## The Master Diagram
 
@@ -18,8 +18,8 @@ There is no single cosmic tree, no one god, and no one institution holding every
 |---------|-------------|------|
 | **The Whole** | The totality of existence, its possible creator, and the axioms | [cosmology/the-whole.md](cosmology/the-whole.md) |
 | **The Three Axioms** | Presence, Difference, and Continuance — the irreducible conditions of existence | [cosmology/axioms.md](cosmology/axioms.md) |
-| **The Accord** | The principles that permit coherent existence | [cosmology/the-accord.md](cosmology/the-accord.md) |
-| **Worldfolds** | Individual universes, their timelines, and clusters | [cosmology/worldfolds.md](cosmology/worldfolds.md) |
+| **The Accord** | The emergent coherence arising from the three axioms | [cosmology/the-accord.md](cosmology/the-accord.md) |
+| **Worldfolds** | Worldfolds, Courses, and Clusters | [cosmology/worldfolds.md](cosmology/worldfolds.md) |
 | **The Between** | The space between realities and its route networks | [cosmology/the-between.md](cosmology/the-between.md) |
 | **Domains** | Distinct cosmological environments — not to be confused with physical dimensions | [cosmology/domains.md](cosmology/domains.md) |
 | **Time** | Temporal structures, the Hinge, and the consequences of time travel | [cosmology/time.md](cosmology/time.md) |

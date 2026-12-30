@@ -20,7 +20,7 @@ Examples:
 
 Domains connected to multiple Worldfolds. They may have their own native inhabitants, geography, and rules.
 
-A vast domain might be reachable from a thousand different universes. Its inhabitants might not even know that those universes exist.
+A vast Domain might be reachable from a thousand different Worldfolds. Its inhabitants might not even know that those Worldfolds exist.
 
 ### Detached Domains
 

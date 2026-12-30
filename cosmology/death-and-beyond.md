@@ -32,7 +32,7 @@ A being in the Quiet retains its Thread and at least some of its memory and expe
 
 Distinct afterlife Domains. Some are associated with gods, religions, civilisations, or species. Others are ancient Domains that predate known religions.
 
-A Haven might have specific entry conditions. It need not be replicated once for every universe, nor does it need to be shared by every universe. It might be a Shared Domain, accessible to eligible souls from several Worldfolds.
+A Haven might have specific entry conditions. It need not be replicated once for every Worldfold, nor does it need to be shared by every Worldfold. It might be a Shared Domain, accessible to eligible Personal Continuances (souls) from several Worldfolds.
 
 A being that enters a Haven retains its Personal Continuance — its Thread, its memories, its identity. What changes is the context: it now exists within a Domain rather than a Worldfold.
 

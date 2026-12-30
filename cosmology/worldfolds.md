@@ -16,7 +16,7 @@ A Worldfold may have a familiar universe with galaxies and stars. It may have so
 
 ## Courses and Divergence
 
-A Course can diverge from another Course without necessarily becoming a completely unrelated Worldfold. A sufficiently fundamental divergence might eventually produce a new Worldfold, but not every tiny decision generates an entirely new universe.
+A Course can diverge from another Course without necessarily becoming a completely unrelated Worldfold. A sufficiently fundamental divergence might eventually produce a new Worldfold, but not every tiny decision generates an entirely new Worldfold.
 
 This gives us a useful distinction between universes and timelines. Courses are histories. Worldfolds are realities.
 
@@ -24,9 +24,9 @@ This gives us a useful distinction between universes and timelines. Courses are 
 
 A Cluster is what would ordinarily be called a multiverse — a collection of related Worldfolds.
 
-There can be multiple Clusters. There is no reason to assume that every universe in existence belongs to one giant, neatly connected multiverse.
+There can be multiple Clusters. There is no reason to assume that every Worldfold in existence belongs to one giant, neatly connected multiverse.
 
-Cluster membership is not exclusive. A Worldfold can belong to more than one Cluster, because a Cluster is defined by a particular structural relationship — a shared origin, a common set of physical laws, a connective network — not by exclusive ownership. Two Clusters can overlap through a shared Worldfold, or even share a Domain without sharing their constituent universes.
+Cluster membership is not exclusive. A Worldfold can belong to more than one Cluster, because a Cluster is defined by a particular structural relationship — a shared origin, a common set of physical laws, a connective network — not by exclusive ownership. Two Clusters can overlap through a shared Worldfold, or even share a Domain without sharing their constituent Worldfolds.
 
 This means a Cluster is not necessarily a sealed multiverse. It is a pattern of relationship, not a container.
 

@@ -104,8 +104,7 @@ Every page should maintain three distinct categories:
 
 ## Writing Guidelines
 
-- Keep terminology consistent with [GLOSSARY.md](GLOSSARY.md).
-- Use "Domain" for cosmological realms, "dimension" for physical/mathematical axes.
+- Keep terminology consistent with [GLOSSARY.md](GLOSSARY.md). See the **Terminology Conventions** and **Pop-Culture Translation** sections there for capitalisation rules and term mappings.
 - Cross-link related pages with relative paths.
 - When adding a new concept, add its definition to the glossary and check whether it creates or resolves an open question.
 - Do not contradict the [ten principles](PRINCIPLES.md) unless you are proposing a revision to them.
