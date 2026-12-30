@@ -56,7 +56,15 @@ nav:
   - Lore:
     - Open Questions: lore/open-questions.md
     - Known Anomalies: lore/known-anomalies.md
-  - Narratives: narratives/README.md
+  - Narratives:
+    - Overview: narratives/README.md
+    - The Persistence Problem:
+      - Collection: narratives/the-persistence-problem/README.md
+      - The Half-Resurrected: narratives/the-persistence-problem/the-half-resurrected.md
+      - The Clone's Thread: narratives/the-persistence-problem/the-clones-thread.md
+      - The Branching Self: narratives/the-persistence-problem/the-branching-self.md
+      - The Immortal's Thread: narratives/the-persistence-problem/the-immortals-thread.md
+      - The Dissolved Library: narratives/the-persistence-problem/the-dissolved-library.md
   - Contributing: CONTRIBUTING.md
 
 markdown_extensions:
