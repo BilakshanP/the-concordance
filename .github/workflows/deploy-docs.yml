@@ -1,19 +1,8 @@
 name: Deploy Docs
 
 on:
-  # Run after diagram rendering completes (ensures fresh SVGs)
-  workflow_run:
-    workflows: ["Render Mermaid Diagrams"]
-    types: [completed]
-    branches: [main]
-
-  # Also run on pushes that don't trigger diagram rendering
   push:
     branches: [main]
-    paths-ignore:
-      - 'diagrams/**/*.mmd'
-      - '.github/workflows/render-diagrams.yml'
-
   workflow_dispatch:
 
 permissions:
@@ -28,16 +17,14 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    # Skip if triggered by a failed diagram render
-    if: >-
-      github.event_name != 'workflow_run' ||
-      github.event.workflow_run.conclusion == 'success'
     steps:
       - name: Checkout
         uses: actions/checkout@v7
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
         with:
-          # Use latest commit (diagram render may have pushed new SVGs)
-          ref: main
+          node-version: '22'
 
       - name: Setup Python
         uses: actions/setup-python@v5
@@ -45,7 +32,28 @@ jobs:
           python-version: '3.12'
 
       - name: Install dependencies
-        run: pip install mkdocs-material
+        run: |
+          pip install mkdocs-material
+          sudo apt-get update
+          sudo apt-get install -y chromium-browser
+
+      - name: Render diagrams
+        run: |
+          echo '{"args":["--no-sandbox","--disable-setuid-sandbox"]}' > /tmp/puppeteer-config.json
+          find diagrams -name '*.mmd' | while IFS= read -r src; do
+            rel="${src#diagrams/}"
+            name="${rel%.mmd}"
+            out="diagrams/rendered/${name}.svg"
+            mkdir -p "$(dirname "$out")"
+            echo "rendering $name ..."
+            npx -y @mermaid-js/mermaid-cli \
+              -i "$src" \
+              -o "$out" \
+              -t dark \
+              -b transparent \
+              -p /tmp/puppeteer-config.json \
+              --quiet
+          done
 
       - name: Build docs
         env:

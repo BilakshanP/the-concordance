@@ -1,74 +1,55 @@
-name: Render Mermaid Diagrams
+name: Validate Mermaid Diagrams
 
 on:
   push:
     paths:
       - 'diagrams/**/*.mmd'
       - '.github/workflows/render-diagrams.yml'
+  pull_request:
+    paths:
+      - 'diagrams/**/*.mmd'
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
-  render:
+  validate:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v7
 
-      - name: Check if SVGs already updated in this push
-        id: check
-        run: |
-          # If the triggering commit already includes rendered SVG changes,
-          # skip re-rendering to avoid redundant bot commits.
-          if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q '^diagrams/rendered/'; then
-            echo "skip=true" >> "$GITHUB_OUTPUT"
-            echo "SVGs already updated in this commit, skipping render"
-          else
-            echo "skip=false" >> "$GITHUB_OUTPUT"
-          fi
-
       - name: Setup Node.js
-        if: steps.check.outputs.skip != 'true'
         uses: actions/setup-node@v4
         with:
           node-version: '22'
 
       - name: Install Chromium dependencies
-        if: steps.check.outputs.skip != 'true'
         run: |
           sudo apt-get update
           sudo apt-get install -y chromium-browser
 
-      - name: Render .mmd to SVG
-        if: steps.check.outputs.skip != 'true'
+      - name: Validate .mmd files
         run: |
           echo '{"args":["--no-sandbox","--disable-setuid-sandbox"]}' > /tmp/puppeteer-config.json
+          errors=0
           find diagrams -name '*.mmd' | while IFS= read -r src; do
-            rel="${src#diagrams/}"
-            name="${rel%.mmd}"
-            out="diagrams/rendered/${name}.svg"
-            mkdir -p "$(dirname "$out")"
-            echo "rendering $name …"
-            npx -y @mermaid-js/mermaid-cli \
+            name="$(basename "$src" .mmd)"
+            echo "validating $name ..."
+            if ! npx -y @mermaid-js/mermaid-cli \
               -i "$src" \
-              -o "$out" \
+              -o "/tmp/${name}.svg" \
               -t dark \
               -b transparent \
               -p /tmp/puppeteer-config.json \
-              --quiet
+              --quiet; then
+              echo "FAIL: $src"
+              errors=$((errors + 1))
+            fi
           done
-
-      - name: Commit rendered SVGs
-        if: steps.check.outputs.skip != 'true'
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add 'diagrams/rendered/'
-          if git diff --cached --quiet; then
-            echo "No changes to commit"
-          else
-            git commit -m "chore: re-render diagrams from .mmd sources"
-            git push
+          if [ "$errors" -gt 0 ]; then
+            echo "$errors diagram(s) failed validation"
+            exit 1
           fi
+          echo "all diagrams valid"
