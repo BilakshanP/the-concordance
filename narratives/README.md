@@ -10,6 +10,14 @@ These are not canon — they are explorations. They use the established rules to
 
 Five stories about what survives when something essential is lost or changed. Each explores identity, the Thread, and Personal Continuance from a different angle.
 
+### [The First Echo](the-first-echo.md)
+
+A standalone narrative about a scholar who follows an anomalous record in the Archive of Echoes to the edge of the Accord — and what she finds beneath it.
+
+### [Through the Lens](through-the-lens/README.md)
+
+Four documents from Soraya — an Earth-like Worldfold discovering the structure of the Concordance. A field journal, a documentary, a popular science book, and an academic lecture.
+
 ## Contributing
 
 To add a narrative exploration:

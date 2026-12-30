@@ -65,6 +65,13 @@ nav:
       - The Branching Self: narratives/the-persistence-problem/the-branching-self.md
       - The Immortal's Thread: narratives/the-persistence-problem/the-immortals-thread.md
       - The Dissolved Library: narratives/the-persistence-problem/the-dissolved-library.md
+  - The First Echo: narratives/the-first-echo.md
+  - Through the Lens:
+      - Collection: narratives/through-the-lens/README.md
+      - Field Journal: narratives/through-the-lens/field-journal.md
+      - "Beyond the Fold": narratives/through-the-lens/documentary-transcript.md
+      - A Brief History of Everything: narratives/through-the-lens/a-brief-history-of-everything.md
+      - The Velan Lecture: narratives/through-the-lens/the-velan-lecture.md
   - Contributing: CONTRIBUTING.md
 
 markdown_extensions:
