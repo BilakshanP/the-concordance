@@ -107,7 +107,8 @@ See [Identity and Continuance](identity-and-continuance.md) for details.
 - Can an axiom be violated? What would a reality without Presence, Difference, or Continuance even look like?
 - Are the three axioms the *only* axioms, or could there be others that have not been identified?
 - Is there a hierarchy among them? Is Presence more fundamental than Difference, or are they truly co-equal?
-- Did the First Witness, if it exists, create the axioms or emerge from them?
+- Did the First Witness, if it exists, create the axioms or emerge from them? *Note: If the answer is "created," this creates tension with Rule 10 ("The structure of reality is not the creation of any being known to exist within it"). That tension would need to be resolved.*
+- Are the axioms a manifestation of the First Witness, or the First Witness a manifestation of the axioms? Or are they entirely separate concepts?
 - Could a being exist that embodies an axiom — a Principal of Presence, a Principal of Difference, a Principal of Continuance?
 
 ---

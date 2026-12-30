@@ -38,7 +38,7 @@ This question is deliberately unanswered. Some civilisations worship the First W
 
 - Nothing is outside the Whole. [*(Rule 1)*](../PRINCIPLES.md#1-nothing-is-outside-the-whole)
 - Existence does not imply connectivity. [*(Rule 2)*](../PRINCIPLES.md#2-existence-does-not-imply-connectivity)
-- The system is older than its inhabitants. [*(Rule 10)*](../PRINCIPLES.md#10-the-system-is-older-than-its-inhabitants)
+- The system is older than its inhabitants. [*(Rule 10)*](../PRINCIPLES.md#10-the-structure-of-reality-is-not-the-creation-of-any-being-known-to-exist-within-it)
 
 ## Open Questions
 

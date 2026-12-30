@@ -16,6 +16,8 @@ The Archive is not a library in the conventional sense. It is a region of the Be
 
 Whether it was constructed by an ancient civilisation, formed naturally from the deep structure of reality, or was established by an entity of immense power is unknown.
 
+One hypothesis holds that some Great Structures are natural manifestations of the axioms — physical expressions of Presence, Difference, or Continuance that emerged without deliberate construction. If the Archive preserves echoes of events across Courses, it may be a manifestation of Continuance — persistence made structural. This is not established; it is a possibility.
+
 ## Access
 
 Accessing the Archive may require:

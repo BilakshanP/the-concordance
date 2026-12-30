@@ -46,11 +46,31 @@ The Accord is not a police force. It is not an institution, a court, or a counci
 - The Accord is a condition of coherence, not a governing body.
 - Apparent violations are not actual violations.
 
+## Scope
+
+The Accord applies to everything within the Whole — not just Worldfolds. Domains, the Between, Havens, the Quiet Sea, and any other structure that exists must be internally coherent. If the axioms apply universally (and they do — nothing can exist without Presence, Difference, and Continuance), then the Accord — their emergent consequence — applies universally as well.
+
+## Local Breaking
+
+The Accord is universal, but it is not invulnerable. Local violations can occur — brief, contained moments where coherence fails in a specific region.
+
+Think of it like quantum fluctuations: virtual particles that arise and annihilate within the constraints of physical law. A local Accord violation might similarly arise and self-correct — a momentary incoherence that reality resolves by restoring consistency. Under normal conditions, these violations are transient and self-healing.
+
+But what if, by some mechanism, the self-correction were delayed or prevented? What if an entity, an artefact, or an event held a local incoherence open? The result would be a region where the Accord does not fully apply — a place where reality itself is unstable.
+
+This has consequences. A region of sustained Accord failure might become dangerous, unstable, or incomprehensible. It might even become Detached — ejected from the coherent structure of its Worldfold or the Between as a kind of self-correction, quarantining the incoherence to prevent it from spreading.
+
+Whether any of this has actually happened is unknown. But the framework permits it.
+
 ## Open Questions
 
 - Can the Accord be violated locally? What would a true violation look like, as opposed to an apparent one?
 - Are there entities or structures that exist at the edge of the Accord's coherence?
 - If a Worldfold's internal laws become inconsistent, does it collapse or does it transform?
+- Is the Accord self-repairing? If broken locally, does coherence reassert itself — and how quickly?
+- Can an entity deliberately cause local Accord breaking? If so, what would the consequences be?
+- Could sustained Accord failure cause a region to become Detached — ejected from coherent reality as a form of self-correction?
+- Are there truly only three axioms, or could there be aspects of existence that are undocumented or not yet understood as expressions of the three?
 
 ---
 

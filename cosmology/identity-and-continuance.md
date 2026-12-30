@@ -78,7 +78,7 @@ This is deliberately unanswered.
 - The Thread is irreducible. It cannot be divided, only branched.
 - Copies diverge. After separation, two copies are two individuals.
 - Memory is not identity. Reconstructing memories without the Thread does not restore the original individual.
-- The system is older than its inhabitants. [*(Rule 10)*](../PRINCIPLES.md#10-the-system-is-older-than-its-inhabitants) — the Thread, if it is a property of existence, preceded the beings that carry it.
+- The system is older than its inhabitants. [*(Rule 10)*](../PRINCIPLES.md#10-the-structure-of-reality-is-not-the-creation-of-any-being-known-to-exist-within-it) — the Thread, if it is a property of existence, preceded the beings that carry it.
 
 ## Open Questions
 

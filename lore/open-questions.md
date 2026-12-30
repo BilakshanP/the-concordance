@@ -10,12 +10,18 @@ These questions preserve room for discovery. They are not gaps or errors — the
 - If the First Witness exists, is it still present? Is it aware? Does it act?
 - Can the axioms — Presence, Difference, and Continuance — themselves change?
 - Is the Whole finite, infinite, or is the question itself a category error?
+- Did the First Witness create the axioms, or emerge from them? *If "created," this creates tension with Rule 10.*
+- Are the axioms a manifestation of the First Witness, or the First Witness a manifestation of the axioms? Or are they entirely separate?
 
 ## The Accord
 
 - Can the Accord be violated locally? What would a true violation look like, as opposed to an apparent one?
 - Are there entities or structures that exist at the edge of the Accord's coherence?
 - If a Worldfold's internal laws become inconsistent, does it collapse or transform?
+- Is the Accord self-repairing? If broken locally, does coherence reassert itself — and how quickly?
+- Can an entity deliberately cause local Accord breaking? If so, what would the consequences be?
+- Could sustained Accord failure cause a region to become Detached — ejected from coherent reality as a form of self-correction?
+- Are there truly only three axioms, or could there be aspects of existence that are undocumented or not yet understood as expressions of the three?
 
 ## Worldfolds and Courses
 
@@ -103,6 +109,7 @@ These questions preserve room for discovery. They are not gaps or errors — the
 - Does the Quiet Sea have a boundary?
 - What is the Quiet Sea's classification — a region of the Between, a Domain, or something else entirely?
 - Can the Hinge be destroyed?
+- Are some or all of the Great Structures natural manifestations of the axioms? If so, which axiom does each manifest? (e.g. the Archive as Continuance, the Hinge as Difference, the Worldroot as Presence?)
 
 ## The Unmoored
 

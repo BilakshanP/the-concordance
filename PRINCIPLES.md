@@ -38,6 +38,8 @@ Time travel may create consequences rather than simply overwrite history. Changi
 
 No entity, civilisation, or institution has a perfect map of the Whole. There can always be another Worldfold, another Domain, another kind of life, another relationship between things that nobody has discovered.
 
-## 10. The system is older than its inhabitants
+## 10. The structure of reality is not the creation of any being known to exist within it
 
 Gods can be born, civilisations can rise, and entire Worldfolds can disappear without the underlying conditions of existence necessarily changing. The axioms — Presence, Difference, and Continuance — precede everything built upon them.
+
+> *Note: Whether the First Witness, if it exists, is a being "within" the system or something else entirely is an open question. This rule prevents stories where a god trivially created everything — it does not preclude the possibility that the First Witness has a unique relationship with the axioms that defies simple categorisation.*

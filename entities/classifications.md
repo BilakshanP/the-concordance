@@ -68,7 +68,7 @@ Some are refugees. Some are predators. Some are ancient enough to have forgotten
 - Classifications are orthogonal axes, not a hierarchy.
 - Power is not omnipotence. [*(Rule 5)*](../PRINCIPLES.md#5-power-is-not-omnipotence)
 - Access is not ownership. [*(Rule 4)*](../PRINCIPLES.md#4-access-is-not-ownership)
-- The system is older than its inhabitants. [*(Rule 10)*](../PRINCIPLES.md#10-the-system-is-older-than-its-inhabitants)
+- The system is older than its inhabitants. [*(Rule 10)*](../PRINCIPLES.md#10-the-structure-of-reality-is-not-the-creation-of-any-being-known-to-exist-within-it)
 
 ## Open Questions
 
