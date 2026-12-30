@@ -33,19 +33,31 @@ The island analogy holds: the ocean between islands is not one uniform body of w
 
 There is no single universal highway. There are multiple independent networks:
 
-| Network | Function |
-|---------|----------|
-| **Rootways** | Connect particular Worldfolds and their associated Domains. Form the Worldroot. |
-| **Starways** | Natural corridors formed by unusual cosmic alignments. |
-| **Dreamways** | Routes navigable through consciousness, memory, or symbolic relationships. |
-| **Arches** | Artificial portals constructed using technology or magic. |
-| **Deepways** | Rare passages through Detached or otherwise unreachable Domains. |
+| Network | Method | Typical Endpoints |
+|---------|--------|-------------------|
+| **Rootways** | Organic, living pathways | Worldfolds and their associated Domains. Form the Worldroot. |
+| **Starways** | Natural corridors formed by unusual cosmic alignments | Worldfold to Worldfold (physical traversal of the Between). |
+| **Dreamways** | Routes navigable through consciousness, memory, or symbolic relationships | Worldfolds or Domains — consciousness is less bound by physical structure. |
+| **Arches** | Artificial portals constructed using technology or magic | Any combination — built for specific needs. Worldfold to Worldfold, Worldfold to Domain, Domain to Domain. |
+| **Deepways** | Rare, poorly understood passages | Typically Detached Domains or otherwise unreachable places. |
+
+Endpoints are typical, not absolute. A Domain with unusual properties might be compatible with more than one method of travel. The nature of a route network describes how it works, not a rigid constraint on where it can go.
 
 A civilisation might know the Rootways intimately and have no understanding of the Dreamways. A god might be able to travel through the Dreamways but be completely incapable of opening an Arch.
 
 ## Consequences
 
 Being powerful does not mean being able to travel everywhere. Each network requires different knowledge, capabilities, or resources. Mastery of one does not imply mastery of another.
+
+## Connectivity and Concealment
+
+In principle, the Between can connect everything within the Whole. Every Worldfold, every Domain, every structure — a path exists, somewhere, through the Between.
+
+But finding that path is the hard part.
+
+A route may be unknown — no civilisation has ever mapped it. It may be impractical — traversable in principle but requiring resources or time beyond any being's capacity. It may be concealed — a sufficiently powerful entity can sever connections, hide pathways, or make destinations virtually unreachable through rituals, artefacts, technology, or other mechanisms.
+
+Consider an analogy: a distant star may be visible but unreachable within a human lifetime. A more distant star may be receding faster than any ship could follow. And the most distant stars have light that has not yet reached us — we do not even know they exist. The same applies to routes through the Between. Some are known, some are theoretical, and some are beyond the reach of knowledge itself. [*(Rule 9)*](../PRINCIPLES.md#9-knowledge-is-incomplete)
 
 ## Established Principles
 
@@ -59,6 +71,7 @@ Being powerful does not mean being able to travel everywhere. Each network requi
 - Can new route networks form naturally, or are the five known types the only possibilities?
 - What happens to a being stranded in a turbulent region of the Between?
 - Are there native inhabitants of the Between itself?
+- Are Deepways a true category of route network, or a catch-all name for passages that are poorly understood or defy classification?
 - Can someone transition from one route network to another while in the Between? The topology section establishes that this is not straightforward — "a being traversing a Rootway cannot simply step sideways into a Dreamway" — but whether specific transitions exist under certain conditions is unresolved.
 - Does the Between have a topology that can be mapped, or does its structure change?
 

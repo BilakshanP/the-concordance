@@ -30,6 +30,7 @@ These questions preserve room for discovery. They are not gaps or errors — the
 - Can new route networks form naturally, or are the five known types the only possibilities?
 - What happens to a being stranded in a turbulent region of the Between?
 - Are there native inhabitants of the Between itself?
+- Are Deepways a true category of route network, or a catch-all name for passages that are poorly understood or defy classification?
 - Can someone transition from one route network to another while in the Between, or must they return to a Worldfold first?
 - Does the Between have a topology that can be mapped, or does its structure change?
 
@@ -38,6 +39,9 @@ These questions preserve room for discovery. They are not gaps or errors — the
 - Can an Attached Domain survive the destruction of its Worldfold?
 - Can a Detached Domain become Attached, or vice versa?
 - What determines whether a pocket realm qualifies as an Attached Domain?
+- Can a Domain change its parent? Can a Worldfold-bound Domain become Detached if the Worldfold is destroyed but the Domain survives?
+- Are there Domains whose parent is the Whole itself, rather than a Worldfold, Cluster, or the Between?
+- Can severed connections to a Domain be restored, or is concealment permanent?
 
 ## Time
 

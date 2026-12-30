@@ -49,8 +49,10 @@ flowchart TB
 
     R -. "connects" .-> F
     S -. "connects" .-> F
-    DW -. "accesses" .-> D
-    AR -. "opens passage to" .-> D
+    DW -. "typically accesses" .-> D
+    AR -. "connects any" .-> F
+    AR -. "connects any" .-> D
+    DP -. "rare passage" .-> D3
     HV -. "receives dead from" .-> F
 
     WR -. "connects" .-> F

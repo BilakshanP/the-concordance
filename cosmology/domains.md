@@ -38,6 +38,18 @@ A Domain's relationship with a Worldfold determines what happens to it when that
 
 There is no automatic rule that destroying a Worldfold destroys every Domain associated with it.
 
+## Domain Accessibility
+
+A Domain can be reached in several ways, depending on its relationship to the structure around it:
+
+- **Direct access:** An Attached Domain may be directly accessible from its parent Worldfold without traversing the Between. The Mirror Domain of a Worldfold might be as close as a reflection.
+- **Through the Between:** If no direct passage exists, reaching a Domain requires going through the Between — via a route network or by navigating the Between's raw geography.
+- **Concealed or severed:** A sufficiently powerful entity can conceal paths, sever connections, or make a Domain virtually unreachable through rituals, artefacts, technology, or other mechanisms. Such a Domain may still exist but be effectively inaccessible.
+
+A Detached Domain has no parent Worldfold. It is unreachable by every *known* Worldfold — but that is a limitation of knowledge, not necessarily a fundamental impossibility. Deepways are the most common (and poorly understood) paths to Detached Domains.
+
+See [The Between](the-between.md) for details on route networks and connectivity.
+
 ## Havens as Domains
 
 Havens — distinct afterlife Domains — are among the most narratively significant Domains in the Concordance. A Haven might be an Attached Domain (tied to one Worldfold's religious tradition), a Shared Domain (accessible to eligible souls from many Worldfolds), or even a Detached Domain (an ancient afterlife with no current connection to any living Worldfold).
@@ -56,6 +68,9 @@ Which classification a Haven holds is not universal — it depends on the specif
 - Can a Detached Domain become Attached, or vice versa?
 - Are there domains that exist at the boundary between categories?
 - What determines whether a pocket realm is an Attached Domain or something lesser?
+- Can a Domain change its parent? For example, can a Worldfold-bound Domain become Detached if the Worldfold is destroyed but the Domain survives?
+- Are there Domains whose parent is the Whole itself, rather than a Worldfold, Cluster, or the Between?
+- Can severed connections to a Domain be restored, or is concealment permanent?
 
 ---
 
